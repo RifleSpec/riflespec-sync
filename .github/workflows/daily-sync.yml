@@ -1,0 +1,30 @@
+name: Daily RifleSpec Catalog Check
+on:
+  schedule:
+    - cron: "17 12 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install requests beautifulsoup4 openai
+      - env:
+          XAI_API_KEY: ${{ secrets.XAI_API_KEY }}
+        run: python daily_sync.py
+      - name: Commit updated state and report
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add state.json daily_report.json
+          if ! git diff --staged --quiet; then
+            git commit -m "chore: daily catalog check"
+            git push
+          fi
