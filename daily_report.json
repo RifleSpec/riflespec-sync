@@ -1,35 +1,140 @@
 {
-  "run_at": "2026-12-18T05:33:54.665925+00:00",
-  "broken": [
+  "run_at": "2026-12-18T05:44:07.678842+00:00",
+  "total_catalog_products": 12,
+  "added_or_updated": 12,
+  "rejected_candidates": 18,
+  "items": [
     {
-      "url": "https://palmettostatearmory.com/psa-11-5-carbine-length-5-56-1-7-nitride-10-5-lightweight-hex-mlok-upper-w-bcg-ch-fde.html",
-      "status": 403,
-      "error": null
+      "title": "Bravo Company Manufacturing AR-15 Lower Receiver with Mod 0 Stock - Complete Lower",
+      "brand": "Bravo Company Manufacturing",
+      "mpn": "BCM-LRG-STK-MOD-0-BLK",
+      "price_usd": 479.99,
+      "url": "https://www.primaryarms.com/bravo-company-complete-ar-15-lower-mod-0-stock-complete-lower",
+      "image_url": null,
+      "http_status": 200,
+      "verified_at": "2026-12-18T05:41:04.071109+00:00",
+      "query": "AR-15 complete lower receiver"
     },
     {
-      "url": "https://www.brownells.com/gun-parts/rifle-parts/rifle-barrels-parts/core-series-.223-wylde-chrome-lined-barrels-for-ar-15/",
-      "status": 403,
-      "error": null
-    }
-  ],
-  "updated": [
-    {
-      "url": "https://www.primaryarms.com/bcm-mk2-ar-15-complete-lower-receiver-mod-0-stock-fde_2?quantity=1",
-      "final_url": "https://www.primaryarms.com/bcm-mk2-ar-15-complete-lower-receiver-mod-0-stock-fde_2?quantity=1",
-      "mpn": "LRG-RMS-STK-MOD-0-FDE",
-      "price_usd": 549.0,
-      "in_stock": true,
-      "weight_oz": null,
-      "image_url": "https://www.primaryarms.comundefined"
+      "title": "Guntec USA CHARGE-AMBI AR-15 Ambidextrous Charging Handle Black Aluminum",
+      "brand": "Guntec USA",
+      "mpn": "CHARGING-AMBI",
+      "price_usd": 31.4,
+      "url": "https://www.lockedloaded.com/guntec-usa-charge-ambi-ar-15-ambidextrous-charging-handle-black",
+      "image_url": "https://images.2adata.com/product_images/catalog/88/76116_88c1a14487.jpg",
+      "http_status": 200,
+      "verified_at": "2026-12-18T05:42:43.079055+00:00",
+      "query": "AR-15 ambidextrous charging handle"
     },
     {
-      "url": "https://www.opticsplanet.com/eotech-holographic-weapon-sight-us-made-black-non-night-vision-compatible-518-a6.html",
-      "final_url": "https://www.opticsplanet.com/eotech-holographic-weapon-sight-us-made-black-non-night-vision-compatible-518-a6.html",
-      "mpn": null,
-      "price_usd": null,
-      "in_stock": null,
-      "weight_oz": null,
-      "image_url": "https://www.opticsplanet.com/i/200-200-ffffff/opplanet-eotech-1-weapon-sight-black-non-night-vision-compatible-518-a65-et-rd-518a65-main.jpg"
+      "title": "RADIAN WEAPONS Raptor SL Charging Handle fits AR15/M16, Ambi | Black",
+      "brand": "Radian Weapons",
+      "mpn": "R0176",
+      "price_usd": 104.95,
+      "url": "https://www.kygunco.com/product/radian-weapons-r0176-raptor-sl-charging-handle-ar15-black",
+      "image_url": "https://cdn.kygunco.com/assets/products/244659/thumbnail.jpg?v=1713457739",
+      "http_status": 200,
+      "verified_at": "2026-12-18T05:42:44.275210+00:00",
+      "query": "AR-15 ambidextrous charging handle"
+    },
+    {
+      "title": "EOTech XPS2-0 Holographic Sight - Circle Dot",
+      "brand": "EOTech",
+      "mpn": "XPS2-0",
+      "price_usd": 549.99,
+      "url": "https://www.primaryarms.com/eotech-xps2-0-holographic-weapon-sight",
+      "image_url": null,
+      "http_status": 200,
+      "verified_at": "2026-12-18T05:43:32.033119+00:00",
+      "query": "EOTech holographic sight"
+    },
+    {
+      "title": "EOTech EXPS3-0 Holographic Sight - Circle Dot",
+      "brand": "EOTech",
+      "mpn": "EXPS3-0",
+      "price_usd": 815.0,
+      "url": "https://www.primaryarms.com/eotech-exps3-0-holographic-weapon-sight",
+      "image_url": null,
+      "http_status": 200,
+      "verified_at": "2026-12-18T05:43:32.586447+00:00",
+      "query": "EOTech holographic sight"
+    },
+    {
+      "title": "EOTech EXPS2-0 Holographic Sight - Circle Dot",
+      "brand": "EOTech",
+      "mpn": "EXPS2-0",
+      "price_usd": 699.0,
+      "url": "https://www.primaryarms.com/eotech-exps2-0-holographic-weapon-sight",
+      "image_url": null,
+      "http_status": 200,
+      "verified_at": "2026-12-18T05:43:33.263828+00:00",
+      "query": "EOTech holographic sight"
+    },
+    {
+      "title": "EOTech 512-0 Holographic Sight - Circle Dot",
+      "brand": "EOTech",
+      "mpn": "512.A65",
+      "price_usd": 419.99,
+      "url": "https://www.primaryarms.com/eotech-512-0-holographic-sight",
+      "image_url": null,
+      "http_status": 200,
+      "verified_at": "2026-12-18T05:43:34.083051+00:00",
+      "query": "EOTech holographic sight"
+    },
+    {
+      "title": "EOTECH EXPS3-0 TAN HOLOGRAPHIC SIGHT",
+      "brand": "EOTECH",
+      "mpn": "EXPS3-0TAN",
+      "price_usd": 708.65,
+      "url": "https://www.kygunco.com/product/eotech-exps3-0tan-exps3-0-tan-holographic-sight",
+      "image_url": "https://cdn.kygunco.com/assets/products/48742/thumbnail.jpg?v=1713456613",
+      "http_status": 200,
+      "verified_at": "2026-12-18T05:43:35.600708+00:00",
+      "query": "EOTech holographic sight"
+    },
+    {
+      "title": "CMT HDM 13.0 Free Float M-LOK Handguard",
+      "brand": "Cross Machine Tool",
+      "mpn": "CMT-HDM-130",
+      "price_usd": 157.99,
+      "url": "https://cmttac.com/products/hdm-13-0-rail/",
+      "image_url": "https://cmttac.com/assets/catalog/hdm-13-0-hdm-13-rs.jpg",
+      "http_status": 200,
+      "verified_at": "2026-12-18T05:44:04.284302+00:00",
+      "query": "13 inch M-LOK handguard rail"
+    },
+    {
+      "title": "Battle Arms Development WORKHORSE 13\" Free Float M-LOK Handguard",
+      "brand": "Battle Arms Development",
+      "mpn": "BAD-WH13-MLOK",
+      "price_usd": 183.95,
+      "url": "https://battlearmsdevelopment.com/shop/bad-wh-hg-mlok-13-workhorse-13-free-float-rail-m-lok-rail-handguard-w-asal-lock-920",
+      "image_url": "https://battlearmsdevelopment.com/web/image/product.template/920/image_1024?unique=951f4fc",
+      "http_status": 200,
+      "verified_at": "2026-12-18T05:44:04.990868+00:00",
+      "query": "13 inch M-LOK handguard rail"
+    },
+    {
+      "title": "Leapers UTG Pro AR-15 13\" Super Slim M-LOK Handguard",
+      "brand": "Leapers",
+      "mpn": "MTU006SSM",
+      "price_usd": 129.99,
+      "url": "https://daytonatactical.com/products/leapers-utg-pro-ar-15-13-super-slim-m-lok-handguard-black/",
+      "image_url": "https://daytonatactical.com/wp-content/uploads/2018/11/utg-leapers-13-inch-super-slim-m-lok-handguard-black_grande.jpg",
+      "http_status": 200,
+      "verified_at": "2026-12-18T05:44:06.282087+00:00",
+      "query": "13 inch M-LOK handguard rail"
+    },
+    {
+      "title": "Bravo Company RAIDER-M13 13\" M-LOK Free-Floating Rail",
+      "brand": "Bravo Company",
+      "mpn": "BCM-RAIDER-M13-556-BLK",
+      "price_usd": 249.0,
+      "url": "https://www.kygunco.com/product/bravo-company-raider-m13-rail-black-13-m-lok-free-floating-ar",
+      "image_url": "https://cdn.kygunco.com/assets/products/261968/thumbnail.jpg?v=1725994137",
+      "http_status": 200,
+      "verified_at": "2026-12-18T05:44:07.277484+00:00",
+      "query": "13 inch M-LOK handguard rail"
     }
   ]
 }
