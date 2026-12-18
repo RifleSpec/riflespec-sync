@@ -1,158 +1,119 @@
 import csv
 import json
 import os
-import time
+import re
 from datetime import datetime, timezone
-from urllib.parse import urlparse
 
 import requests
-from bs4 import BeautifulSoup
 from openai import OpenAI
 
-HEADERS = {
-    "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36",
-    "Accept-Language": "en-US,en;q=0.9",
-}
 client = OpenAI(api_key=os.environ["XAI_API_KEY"], base_url="https://api.x.ai/v1")
 
-BLOCK_PHRASES = (
-    "checking your browser",
-    "just a moment",
-    "cf-browser-verification",
-    "attention required",
-    "access denied",
-    "captcha",
-    "robot or human",
+SPEC_KEYS = (
+    "caliber",
+    "barrel_length_in",
+    "twist_rate",
+    "thread_pitch",
+    "handguard_system",
+    "handguard_length_in",
+    "optic_footprint",
+    "weight_oz",
+    "overall_length_in",
+    "finish",
 )
 
-
-def is_clean_url(url: str | None) -> bool:
-    if not url or not isinstance(url, str):
-        return False
-    u = url.strip()
-    if not u.startswith(("http://", "https://")):
-        return False
-    low = u.lower()
-    if "undefined" in low or ".." in urlparse(u).path:
-        return False
-    return True
+SYSTEM_PROMPT = """Use web_search to find real product listings, read their pages, and return ONLY a JSON array.
+Each item must have: title, brand, mpn, price_usd, url, image_url, specs.
+- Only include direct product pages you actually browsed.
+- Set image_url to a real image URL from that listing (or null).
+- Set specs using ONLY these keys (null if unknown):
+  caliber, barrel_length_in, twist_rate, thread_pitch, handguard_system, handguard_length_in, optic_footprint, weight_oz, overall_length_in, finish.
+- Never guess or invent URLs, images, prices, MPNs, or specs. No markdown."""
 
 
-def discover_products(query: str, limit: int = 6) -> list[dict]:
+def clean_url(u):
+    if not isinstance(u, str):
+        return None
+    u = u.strip()
+    if not u.startswith(("http://", "https://")) or "undefined" in u.lower():
+        return None
+    return u
+
+
+def alive(url):
+    try:
+        r = requests.head(url, timeout=10, allow_redirects=True)
+        if r.status_code == 405:
+            r = requests.get(url, timeout=12, allow_redirects=True, stream=True)
+        return r.status_code == 200
+    except requests.RequestException:
+        return False
+
+
+def discover(query, limit=6):
     resp = client.responses.create(
         model="grok-4.7",
-        tools=[{"type": "web_search"}],
+        tools=[{"type": "web_search", "enable_image_search": True}],
         input=[
-            {
-                "role": "system",
-                "content": (
-                    "Return ONLY a JSON array of objects with keys: "
-                    "title, brand, mpn, price_usd, url. "
-                    "Include only direct product listing URLs. No markdown, no extra text."
-                ),
-            },
-            {"role": "user", "content": f"Find up to {limit} direct product listings for: {query}"},
+            {"role": "system", "content": SYSTEM_PROMPT},
+            {"role": "user", "content": f"Find up to {limit} products for: {query}"},
         ],
     )
-    raw = (resp.output_text or "").strip()
-    if raw.startswith("```"):
-        raw = raw.strip("`")
-        if raw.lower().startswith("json"):
-            raw = raw[4:]
-        raw = raw.strip()
+    raw = re.sub(r"^```(?:json)?\s*|\s*```$", "", (resp.output_text or "").strip(), flags=re.I)
     try:
-        items = json.loads(raw)
+        data = json.loads(raw)
+        return data if isinstance(data, list) else []
     except json.JSONDecodeError:
         return []
-    return items if isinstance(items, list) else []
 
 
-def verify_live_product(item: dict) -> dict | None:
-    url = (item.get("url") or "").strip()
-    if not is_clean_url(url):
-        return None
+def main():
+    catalog = json.load(open("catalog.json", encoding="utf-8")) if os.path.exists("catalog.json") else {}
+    queries = (
+        [r["query"].strip() for r in csv.DictReader(open("queries.csv", encoding="utf-8")) if r.get("query", "").strip()]
+        if os.path.exists("queries.csv")
+        else ["AR-15 complete lower receiver", "5.56 upper receiver assembly", "AR-15 ambidextrous charging handle", "EOTech holographic sight", "13 inch M-LOK handguard rail"]
+    )
 
-    try:
-        r = requests.get(url, headers=HEADERS, timeout=15, allow_redirects=True)
-    except requests.RequestException:
-        return None
-
-    if r.status_code != 200 or not is_clean_url(r.url):
-        return None
-
-    html = r.text or ""
-    low = html.lower()
-    if any(p in low for p in BLOCK_PHRASES):
-        return None
-
-    soup = BeautifulSoup(html, "html.parser")
-    og = soup.find("meta", property="og:image")
-    og_url = og.get("content", "").strip() if og and og.get("content") else None
-    page_title = (soup.title.string or "").strip() if soup.title and soup.title.string else ""
-
-    return {
-        "title": (item.get("title") or page_title or "")[:180] or None,
-        "brand": item.get("brand"),
-        "mpn": item.get("mpn"),
-        "price_usd": item.get("price_usd"),
-        "url": r.url,
-        "image_url": og_url if is_clean_url(og_url) else None,
-        "http_status": r.status_code,
-        "verified_at": datetime.now(timezone.utc).isoformat(),
-    }
-
-
-def load_queries(path: str = "queries.csv") -> list[str]:
-    if os.path.exists(path):
-        with open(path, newline="", encoding="utf-8") as f:
-            rows = [(r.get("query") or "").strip() for r in csv.DictReader(f)]
-            rows = [q for q in rows if q]
-            if rows:
-                return rows
-    return [
-        "AR-15 complete lower receiver",
-        "5.56 upper receiver assembly",
-        "AR-15 ambidextrous charging handle",
-        "EOTech holographic sight",
-        "13 inch M-LOK handguard rail",
-    ]
-
-
-def main(catalog_path="catalog.json", report_path="daily_report.json"):
-    catalog = json.load(open(catalog_path, encoding="utf-8")) if os.path.exists(catalog_path) else {}
-    queries = load_queries()
-    added_or_updated = []
-    rejected = 0
-
-    for query in queries:
-        candidates = discover_products(query, limit=6)
-        for cand in candidates:
-            verified = verify_live_product(cand)
-            if not verified:
+    updated, rejected = [], 0
+    for q in queries:
+        for item in discover(q):
+            url = clean_url(item.get("url"))
+            if not url or not alive(url):
                 rejected += 1
                 continue
+            img = clean_url(item.get("image_url"))
+            if img and not alive(img):
+                img = None
+            specs = {k: (item.get("specs") or {}).get(k) for k in SPEC_KEYS}
+            entry = {
+                "title": item.get("title"),
+                "brand": item.get("brand"),
+                "mpn": item.get("mpn"),
+                "price_usd": item.get("price_usd"),
+                "url": url,
+                "image_url": img,
+                "specs": specs,
+                "query": q,
+                "verified_at": datetime.now(timezone.utc).isoformat(),
+            }
+            prev = catalog.get(url)
+            if not prev or {k: v for k, v in prev.items() if k != "verified_at"} != {k: v for k, v in entry.items() if k != "verified_at"}:
+                catalog[url] = entry
+                updated.append(entry)
 
-            key = verified["url"]
-            prev = catalog.get(key)
-            if prev != verified:
-                catalog[key] = {**verified, "query": query}
-                added_or_updated.append(catalog[key])
-            time.sleep(0.4)
-
-    with open(catalog_path, "w", encoding="utf-8") as f:
-        json.dump(catalog, f, indent=2)
-
-    report = {
-        "run_at": datetime.now(timezone.utc).isoformat(),
-        "total_catalog_products": len(catalog),
-        "added_or_updated": len(added_or_updated),
-        "rejected_candidates": rejected,
-        "items": added_or_updated,
-    }
-    with open(report_path, "w", encoding="utf-8") as f:
-        json.dump(report, f, indent=2)
-
-    print(f"Catalog total: {len(catalog)} | Added/Updated: {len(added_or_updated)} | Rejected: {rejected}")
+    json.dump(catalog, open("catalog.json", "w", encoding="utf-8"), indent=2)
+    json.dump(
+        {
+            "run_at": datetime.now(timezone.utc).isoformat(),
+            "total_catalog_products": len(catalog),
+            "added_or_updated": len(updated),
+            "rejected_candidates": rejected,
+            "items": updated,
+        },
+        open("daily_report.json", "w", encoding="utf-8"),
+        indent=2,
+    )
 
 
 if __name__ == "__main__":
