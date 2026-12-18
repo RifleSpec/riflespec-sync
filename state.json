@@ -1,1 +1,20 @@
-{}
+{
+  "https://www.primaryarms.com/bcm-mk2-ar-15-complete-lower-receiver-mod-0-stock-fde_2?quantity=1": {
+    "hash": "0934997a4256e26dc6c6605964ac0d759ec174db968a8c3f99c12446d30a1568",
+    "final_url": "https://www.primaryarms.com/bcm-mk2-ar-15-complete-lower-receiver-mod-0-stock-fde_2?quantity=1",
+    "mpn": "LRG-RMS-STK-MOD-0-FDE",
+    "price_usd": 549.0,
+    "in_stock": true,
+    "weight_oz": null,
+    "image_url": "https://www.primaryarms.comundefined"
+  },
+  "https://www.opticsplanet.com/eotech-holographic-weapon-sight-us-made-black-non-night-vision-compatible-518-a6.html": {
+    "hash": "eb6c6e091ae78a2debdd1b3b3b1c2287d9850f40066c5181ce4c867a4c1abe69",
+    "final_url": "https://www.opticsplanet.com/eotech-holographic-weapon-sight-us-made-black-non-night-vision-compatible-518-a6.html",
+    "mpn": null,
+    "price_usd": null,
+    "in_stock": null,
+    "weight_oz": null,
+    "image_url": "https://www.opticsplanet.com/i/200-200-ffffff/opplanet-eotech-1-weapon-sight-black-non-night-vision-compatible-518-a65-et-rd-518a65-main.jpg"
+  }
+}

@@ -1,11 +1,35 @@
 {
-  "run_at": "2026-12-18T05:16:51.270871+00:00",
+  "run_at": "2026-12-18T05:33:54.665925+00:00",
   "broken": [
     {
-      "url": "https://example.com/some-barrel",
-      "status": 404,
+      "url": "https://palmettostatearmory.com/psa-11-5-carbine-length-5-56-1-7-nitride-10-5-lightweight-hex-mlok-upper-w-bcg-ch-fde.html",
+      "status": 403,
+      "error": null
+    },
+    {
+      "url": "https://www.brownells.com/gun-parts/rifle-parts/rifle-barrels-parts/core-series-.223-wylde-chrome-lined-barrels-for-ar-15/",
+      "status": 403,
       "error": null
     }
   ],
-  "updated": []
+  "updated": [
+    {
+      "url": "https://www.primaryarms.com/bcm-mk2-ar-15-complete-lower-receiver-mod-0-stock-fde_2?quantity=1",
+      "final_url": "https://www.primaryarms.com/bcm-mk2-ar-15-complete-lower-receiver-mod-0-stock-fde_2?quantity=1",
+      "mpn": "LRG-RMS-STK-MOD-0-FDE",
+      "price_usd": 549.0,
+      "in_stock": true,
+      "weight_oz": null,
+      "image_url": "https://www.primaryarms.comundefined"
+    },
+    {
+      "url": "https://www.opticsplanet.com/eotech-holographic-weapon-sight-us-made-black-non-night-vision-compatible-518-a6.html",
+      "final_url": "https://www.opticsplanet.com/eotech-holographic-weapon-sight-us-made-black-non-night-vision-compatible-518-a6.html",
+      "mpn": null,
+      "price_usd": null,
+      "in_stock": null,
+      "weight_oz": null,
+      "image_url": "https://www.opticsplanet.com/i/200-200-ffffff/opplanet-eotech-1-weapon-sight-black-non-night-vision-compatible-518-a65-et-rd-518a65-main.jpg"
+    }
+  ]
 }
