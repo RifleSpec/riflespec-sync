@@ -22,15 +22,26 @@
     "query": "AR-15 ambidextrous charging handle"
   },
   "https://www.kygunco.com/product/radian-weapons-r0176-raptor-sl-charging-handle-ar15-black": {
-    "title": "RADIAN WEAPONS Raptor SL Charging Handle fits AR15/M16, Ambi | Black",
+    "title": "Radian Weapons Raptor SL Charging Handle AR15 Black",
     "brand": "Radian Weapons",
     "mpn": "R0176",
     "price_usd": 104.95,
     "url": "https://www.kygunco.com/product/radian-weapons-r0176-raptor-sl-charging-handle-ar15-black",
-    "image_url": "https://cdn.kygunco.com/assets/products/244659/thumbnail.jpg?v=1713457739",
-    "http_status": 200,
-    "verified_at": "2026-12-18T05:42:44.275210+00:00",
-    "query": "AR-15 ambidextrous charging handle"
+    "image_url": null,
+    "specs": {
+      "caliber": "5.56 NATO",
+      "barrel_length_in": null,
+      "twist_rate": null,
+      "thread_pitch": null,
+      "handguard_system": null,
+      "handguard_length_in": null,
+      "optic_footprint": null,
+      "weight_oz": null,
+      "overall_length_in": null,
+      "finish": "Type III hard coat anodized black"
+    },
+    "query": "AR-15 ambidextrous charging handle",
+    "verified_at": "2026-12-18T06:01:10.476928+00:00"
   },
   "https://www.primaryarms.com/eotech-xps2-0-holographic-weapon-sight": {
     "title": "EOTech XPS2-0 Holographic Sight - Circle Dot",
@@ -50,9 +61,20 @@
     "price_usd": 815.0,
     "url": "https://www.primaryarms.com/eotech-exps3-0-holographic-weapon-sight",
     "image_url": null,
-    "http_status": 200,
-    "verified_at": "2026-12-18T05:43:32.586447+00:00",
-    "query": "EOTech holographic sight"
+    "specs": {
+      "caliber": null,
+      "barrel_length_in": null,
+      "twist_rate": null,
+      "thread_pitch": null,
+      "handguard_system": null,
+      "handguard_length_in": null,
+      "optic_footprint": null,
+      "weight_oz": 11.2,
+      "overall_length_in": null,
+      "finish": "Hardcoat Anodized"
+    },
+    "query": "EOTech holographic sight",
+    "verified_at": "2026-12-18T06:04:08.821148+00:00"
   },
   "https://www.primaryarms.com/eotech-exps2-0-holographic-weapon-sight": {
     "title": "EOTech EXPS2-0 Holographic Sight - Circle Dot",
@@ -88,26 +110,48 @@
     "query": "EOTech holographic sight"
   },
   "https://cmttac.com/products/hdm-13-0-rail/": {
-    "title": "CMT HDM 13.0 Free Float M-LOK Handguard",
+    "title": "HDM 13.0 Free Float M-LOK Handguard",
     "brand": "Cross Machine Tool",
     "mpn": "CMT-HDM-130",
     "price_usd": 157.99,
     "url": "https://cmttac.com/products/hdm-13-0-rail/",
-    "image_url": "https://cmttac.com/assets/catalog/hdm-13-0-hdm-13-rs.jpg",
-    "http_status": 200,
-    "verified_at": "2026-12-18T05:44:04.284302+00:00",
-    "query": "13 inch M-LOK handguard rail"
+    "image_url": null,
+    "specs": {
+      "caliber": null,
+      "barrel_length_in": null,
+      "twist_rate": null,
+      "thread_pitch": null,
+      "handguard_system": "M-LOK",
+      "handguard_length_in": 13,
+      "optic_footprint": null,
+      "weight_oz": null,
+      "overall_length_in": null,
+      "finish": "Type III hardcoat anodize, black"
+    },
+    "query": "13 inch M-LOK handguard rail",
+    "verified_at": "2026-12-18T06:06:13.587300+00:00"
   },
   "https://battlearmsdevelopment.com/shop/bad-wh-hg-mlok-13-workhorse-13-free-float-rail-m-lok-rail-handguard-w-asal-lock-920": {
-    "title": "Battle Arms Development WORKHORSE 13\" Free Float M-LOK Handguard",
+    "title": "WORKHORSE 13\" FREE FLOAT RAIL M-LOK RAIL HANDGUARD W/ ASAL LOCK",
     "brand": "Battle Arms Development",
     "mpn": "BAD-WH13-MLOK",
     "price_usd": 183.95,
     "url": "https://battlearmsdevelopment.com/shop/bad-wh-hg-mlok-13-workhorse-13-free-float-rail-m-lok-rail-handguard-w-asal-lock-920",
-    "image_url": "https://battlearmsdevelopment.com/web/image/product.template/920/image_1024?unique=951f4fc",
-    "http_status": 200,
-    "verified_at": "2026-12-18T05:44:04.990868+00:00",
-    "query": "13 inch M-LOK handguard rail"
+    "image_url": null,
+    "specs": {
+      "caliber": null,
+      "barrel_length_in": null,
+      "twist_rate": null,
+      "thread_pitch": null,
+      "handguard_system": "M-LOK",
+      "handguard_length_in": 13,
+      "optic_footprint": null,
+      "weight_oz": 9.6,
+      "overall_length_in": null,
+      "finish": "Type 3 Black Hardcoat Anodize"
+    },
+    "query": "13 inch M-LOK handguard rail",
+    "verified_at": "2026-12-18T06:06:13.922798+00:00"
   },
   "https://daytonatactical.com/products/leapers-utg-pro-ar-15-13-super-slim-m-lok-handguard-black/": {
     "title": "Leapers UTG Pro AR-15 13\" Super Slim M-LOK Handguard",
@@ -121,14 +165,289 @@
     "query": "13 inch M-LOK handguard rail"
   },
   "https://www.kygunco.com/product/bravo-company-raider-m13-rail-black-13-m-lok-free-floating-ar": {
-    "title": "Bravo Company RAIDER-M13 13\" M-LOK Free-Floating Rail",
+    "title": "BRAVO COMPANY RAIDER-M13 Rail Black 13\" M-LOK Free-Floating AR",
     "brand": "Bravo Company",
-    "mpn": "BCM-RAIDER-M13-556-BLK",
-    "price_usd": 249.0,
+    "mpn": "RAIDERM13556BLK",
+    "price_usd": 249,
     "url": "https://www.kygunco.com/product/bravo-company-raider-m13-rail-black-13-m-lok-free-floating-ar",
-    "image_url": "https://cdn.kygunco.com/assets/products/261968/thumbnail.jpg?v=1725994137",
-    "http_status": 200,
-    "verified_at": "2026-12-18T05:44:07.277484+00:00",
-    "query": "13 inch M-LOK handguard rail"
+    "image_url": null,
+    "specs": {
+      "caliber": null,
+      "barrel_length_in": null,
+      "twist_rate": null,
+      "thread_pitch": null,
+      "handguard_system": "M-LOK",
+      "handguard_length_in": 13,
+      "optic_footprint": null,
+      "weight_oz": null,
+      "overall_length_in": null,
+      "finish": "Black anodized"
+    },
+    "query": "13 inch M-LOK handguard rail",
+    "verified_at": "2026-12-18T06:06:14.501653+00:00"
+  },
+  "https://www.righttobear.com/builders-grade-complete-16-5-56-upper-receiver-a2-12-m-lok-bcg-ch/": {
+    "title": "BG Complete 16\" 5.56 Upper Receiver | A2 | 12\" M-LOK | with BCG & CH",
+    "brand": "RightToBear",
+    "mpn": null,
+    "price_usd": 314.95,
+    "url": "https://www.righttobear.com/builders-grade-complete-16-5-56-upper-receiver-a2-12-m-lok-bcg-ch/",
+    "image_url": null,
+    "specs": {
+      "caliber": "5.56",
+      "barrel_length_in": 16,
+      "twist_rate": "1:7",
+      "thread_pitch": "1/2x28",
+      "handguard_system": "M-LOK",
+      "handguard_length_in": 12,
+      "optic_footprint": null,
+      "weight_oz": null,
+      "overall_length_in": null,
+      "finish": "QPQ"
+    },
+    "query": "5.56 upper receiver assembly",
+    "verified_at": "2026-12-18T05:59:59.070945+00:00"
+  },
+  "https://bravocompanyusa.com/bcm-standard-16-mid-length-upper-receiver-group-w-kmr-A15-handguard/": {
+    "title": "BCM Standard 16\" Mid Length Complete Upper Receiver Group w/ KMR-A15 Handguard",
+    "brand": "BCM",
+    "mpn": "BCM-URG-MID-16-KMR-A-15",
+    "price_usd": 789.65,
+    "url": "https://bravocompanyusa.com/bcm-standard-16-mid-length-upper-receiver-group-w-kmr-A15-handguard/",
+    "image_url": null,
+    "specs": {
+      "caliber": "5.56 NATO",
+      "barrel_length_in": 16,
+      "twist_rate": "1/7",
+      "thread_pitch": null,
+      "handguard_system": "KMR-A15",
+      "handguard_length_in": null,
+      "optic_footprint": null,
+      "weight_oz": null,
+      "overall_length_in": null,
+      "finish": "Manganese Phosphate"
+    },
+    "query": "5.56 upper receiver assembly",
+    "verified_at": "2026-12-18T05:59:59.419249+00:00"
+  },
+  "https://bravocompanyusa.com/bcm-standard-20-upper-receiver-group-w-kmr-A15-handguard/": {
+    "title": "BCM Standard 20\" Complete Upper Receiver Group w/ KMR-A15 Handguard",
+    "brand": "BCM",
+    "mpn": "BCM-URG-Std-20-KMR-A-15",
+    "price_usd": 797.35,
+    "url": "https://bravocompanyusa.com/bcm-standard-20-upper-receiver-group-w-kmr-A15-handguard/",
+    "image_url": null,
+    "specs": {
+      "caliber": "5.56 NATO",
+      "barrel_length_in": 20,
+      "twist_rate": "1/7",
+      "thread_pitch": null,
+      "handguard_system": "KMR-A15",
+      "handguard_length_in": null,
+      "optic_footprint": null,
+      "weight_oz": null,
+      "overall_length_in": null,
+      "finish": "Manganese Phosphate"
+    },
+    "query": "5.56 upper receiver assembly",
+    "verified_at": "2026-12-18T05:59:59.753856+00:00"
+  },
+  "https://www.primaryarms.com/daniel-defense-dd4-riii-16in-5-56-nato-complete-upper-receiver-fde": {
+    "title": "Daniel Defense DD4 RIS III Complete AR-15 Upper Receiver - 5.56 - 16\" - FDE",
+    "brand": "Daniel Defense",
+    "mpn": "23-191-20088-011",
+    "price_usd": 1544.0,
+    "url": "https://www.primaryarms.com/daniel-defense-dd4-riii-16in-5-56-nato-complete-upper-receiver-fde",
+    "image_url": null,
+    "specs": {
+      "caliber": "5.56 NATO",
+      "barrel_length_in": 16,
+      "twist_rate": "1:7",
+      "thread_pitch": "1/2x28",
+      "handguard_system": "RIS III M-LOK",
+      "handguard_length_in": 12.5,
+      "optic_footprint": null,
+      "weight_oz": null,
+      "overall_length_in": null,
+      "finish": "FDE Type III Hard Coat Anodized"
+    },
+    "query": "5.56 upper receiver assembly",
+    "verified_at": "2026-12-18T05:59:59.982044+00:00"
+  },
+  "https://www.wingtactical.com/firearm-parts/ar-15-parts/ar-15-upper-receiver-parts/charging-handles/armaspec-victory-ar15-ambidextrous-charging-handle/": {
+    "title": "Armaspec Victory AR15 Ambidextrous Charging Handle",
+    "brand": "Armaspec",
+    "mpn": "ARM161-BLK",
+    "price_usd": 71.99,
+    "url": "https://www.wingtactical.com/firearm-parts/ar-15-parts/ar-15-upper-receiver-parts/charging-handles/armaspec-victory-ar15-ambidextrous-charging-handle/",
+    "image_url": null,
+    "specs": {
+      "caliber": null,
+      "barrel_length_in": null,
+      "twist_rate": null,
+      "thread_pitch": null,
+      "handguard_system": null,
+      "handguard_length_in": null,
+      "optic_footprint": null,
+      "weight_oz": 1.38,
+      "overall_length_in": null,
+      "finish": "Mil-Spec Type III Hard Coat Anodized"
+    },
+    "query": "AR-15 ambidextrous charging handle",
+    "verified_at": "2026-12-18T06:01:10.102028+00:00"
+  },
+  "https://www.eotechinc.com/products/eotech-hws-xps2": {
+    "title": "HWS XPS2",
+    "brand": "EOTECH",
+    "mpn": "XPS2-1",
+    "price_usd": 679.0,
+    "url": "https://www.eotechinc.com/products/eotech-hws-xps2",
+    "image_url": "http://www.eotechinc.com/cdn/shop/files/xps2_lf_profile.png?v=1755581587",
+    "specs": {
+      "caliber": null,
+      "barrel_length_in": null,
+      "twist_rate": null,
+      "thread_pitch": null,
+      "handguard_system": null,
+      "handguard_length_in": null,
+      "optic_footprint": null,
+      "weight_oz": 9.0,
+      "overall_length_in": 3.8,
+      "finish": null
+    },
+    "query": "EOTech holographic sight",
+    "verified_at": "2026-12-18T06:04:07.191367+00:00"
+  },
+  "https://www.eotechinc.com/products/eotech-hws-xps3": {
+    "title": "HWS XPS3",
+    "brand": "EOTECH",
+    "mpn": "XPS3-0",
+    "price_usd": 799.0,
+    "url": "https://www.eotechinc.com/products/eotech-hws-xps3",
+    "image_url": null,
+    "specs": {
+      "caliber": null,
+      "barrel_length_in": null,
+      "twist_rate": null,
+      "thread_pitch": null,
+      "handguard_system": null,
+      "handguard_length_in": null,
+      "optic_footprint": null,
+      "weight_oz": 9.0,
+      "overall_length_in": 3.8,
+      "finish": null
+    },
+    "query": "EOTech holographic sight",
+    "verified_at": "2026-12-18T06:04:07.560533+00:00"
+  },
+  "https://www.eotechinc.com/products/eotech-hws-512": {
+    "title": "HWS 512",
+    "brand": "EOTECH",
+    "mpn": "512.A65",
+    "price_usd": 569.0,
+    "url": "https://www.eotechinc.com/products/eotech-hws-512",
+    "image_url": "http://www.eotechinc.com/cdn/shop/files/512_lf_profile_22d2f412-5e82-4d93-ba51-7bc753a12da8.png?v=1755581591",
+    "specs": {
+      "caliber": null,
+      "barrel_length_in": null,
+      "twist_rate": null,
+      "thread_pitch": null,
+      "handguard_system": null,
+      "handguard_length_in": null,
+      "optic_footprint": null,
+      "weight_oz": 11.5,
+      "overall_length_in": 5.6,
+      "finish": null
+    },
+    "query": "EOTech holographic sight",
+    "verified_at": "2026-12-18T06:04:07.977043+00:00"
+  },
+  "https://www.eotechinc.com/products/eotech-hws-exps2": {
+    "title": "HWS EXPS2",
+    "brand": "EOTECH",
+    "mpn": "EXPS2-0",
+    "price_usd": 739.0,
+    "url": "https://www.eotechinc.com/products/eotech-hws-exps2",
+    "image_url": null,
+    "specs": {
+      "caliber": null,
+      "barrel_length_in": null,
+      "twist_rate": null,
+      "thread_pitch": null,
+      "handguard_system": null,
+      "handguard_length_in": null,
+      "optic_footprint": null,
+      "weight_oz": 11.2,
+      "overall_length_in": 3.8,
+      "finish": null
+    },
+    "query": "EOTech holographic sight",
+    "verified_at": "2026-12-18T06:04:08.312782+00:00"
+  },
+  "https://www.eotechinc.com/products/hws-exps3-bb": {
+    "title": "HWS EXPS3 Black on Black",
+    "brand": "EOTECH",
+    "mpn": "EXPS3-0-BB",
+    "price_usd": 859.0,
+    "url": "https://www.eotechinc.com/products/hws-exps3-bb",
+    "image_url": null,
+    "specs": {
+      "caliber": null,
+      "barrel_length_in": null,
+      "twist_rate": null,
+      "thread_pitch": null,
+      "handguard_system": null,
+      "handguard_length_in": null,
+      "optic_footprint": null,
+      "weight_oz": 11.2,
+      "overall_length_in": 3.8,
+      "finish": null
+    },
+    "query": "EOTech holographic sight",
+    "verified_at": "2026-12-18T06:04:08.689586+00:00"
+  },
+  "https://kakindustry.com/mlok-handguard-13-inch": {
+    "title": "AR15 MLOK Handguard - 13\"",
+    "brand": "KAK Industry",
+    "mpn": "MO-441-1010-006",
+    "price_usd": 109.95,
+    "url": "https://kakindustry.com/mlok-handguard-13-inch",
+    "image_url": null,
+    "specs": {
+      "caliber": null,
+      "barrel_length_in": null,
+      "twist_rate": null,
+      "thread_pitch": null,
+      "handguard_system": "M-LOK",
+      "handguard_length_in": 13,
+      "optic_footprint": null,
+      "weight_oz": 14.6,
+      "overall_length_in": 13,
+      "finish": "Hard coat anodized"
+    },
+    "query": "13 inch M-LOK handguard rail",
+    "verified_at": "2026-12-18T06:06:13.346150+00:00"
+  },
+  "https://bravocompanyusa.com/bcm-mcmr-13-m-lok-compatible-modular-rail/": {
+    "title": "BCM MCMR-13 (M-LOK Compatible Modular Rail)",
+    "brand": "Bravo Company Manufacturing",
+    "mpn": "BCM-MCMR-13-556-BLK",
+    "price_usd": 224.95,
+    "url": "https://bravocompanyusa.com/bcm-mcmr-13-m-lok-compatible-modular-rail/",
+    "image_url": null,
+    "specs": {
+      "caliber": null,
+      "barrel_length_in": null,
+      "twist_rate": null,
+      "thread_pitch": null,
+      "handguard_system": "M-LOK",
+      "handguard_length_in": 13.4,
+      "optic_footprint": null,
+      "weight_oz": 10.5,
+      "overall_length_in": 13.4,
+      "finish": "Hard Coat Anodized per Mil-A-8625F, Type III, Class 2"
+    },
+    "query": "13 inch M-LOK handguard rail",
+    "verified_at": "2026-12-18T06:06:14.302384+00:00"
   }
 }
