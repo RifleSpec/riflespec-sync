@@ -32,4 +32,5 @@ jobs:
               git pull --rebase --autostash origin main && git push && break
               sleep 2
             done
+            curl -sf -X POST "${{ secrets.VERCEL_DEPLOY_HOOK }}"
           fi
