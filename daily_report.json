@@ -1,19 +1,85 @@
 {
-  "run_at": "2026-12-18T06:20:24.993464+00:00",
-  "total_catalog_products": 40,
-  "added_or_updated": 16,
-  "rejected_candidates": 9,
+  "run_at": "2026-12-19T13:19:51.363092+00:00",
+  "total_catalog_products": 51,
+  "added_or_updated": 13,
+  "rejected_candidates": 11,
   "items": [
     {
-      "title": "BCA BC-15 556 COMPLETE LOWER",
-      "brand": "Bear Creek Arsenal",
-      "mpn": "BCA-DL-15-130",
-      "price_usd": 137.69,
-      "url": "https://friscoguns.com/product/bca-bc-15-556-complete-lower/",
+      "title": "SAA AR15 Complete FORGED Lower Receiver w/ KAK Pistol Tube - NO-LOGO",
+      "brand": "SAA",
+      "mpn": "SAA-MONT406LP-PL",
+      "price_usd": 114.99,
+      "url": "https://www.montanaar15.com/products/saa-ar15-complete-forged-lower-receiver-w-kak-pistol-tube-no-logo.html",
       "image_url": null,
       "specs": {
-        "caliber": "5.56 NATO",
+        "caliber": "Multi",
         "barrel_length_in": null,
+        "twist_rate": null,
+        "thread_pitch": null,
+        "handguard_system": null,
+        "handguard_length_in": null,
+        "optic_footprint": null,
+        "weight_oz": 32,
+        "overall_length_in": null,
+        "finish": "Matte Black Hard-coat Anodized"
+      },
+      "query": "AR-15 complete lower receiver",
+      "verified_at": "2026-12-19T13:09:22.054807+00:00"
+    },
+    {
+      "title": "SAA AR15 Complete FORGED Lower Receiver w/ Tube, NO Stock - NO-LOGO",
+      "brand": "SAA",
+      "mpn": "SAA-MONT406-A2CNS",
+      "price_usd": 116.99,
+      "url": "https://www.montanaar15.com/products/saa-ar15-complete-forged-lower-receiver-w-tube-no-stock-no-logo.html",
+      "image_url": null,
+      "specs": {
+        "caliber": "Multi",
+        "barrel_length_in": null,
+        "twist_rate": null,
+        "thread_pitch": null,
+        "handguard_system": null,
+        "handguard_length_in": null,
+        "optic_footprint": null,
+        "weight_oz": 32,
+        "overall_length_in": null,
+        "finish": "Matte Black Hard-coat Anodized"
+      },
+      "query": "AR-15 complete lower receiver",
+      "verified_at": "2026-12-19T13:09:22.482592+00:00"
+    },
+    {
+      "title": "SAA AR15 Complete FORGED Lower Receiver w/ M4 Collapsing Stock - NO-LOGO",
+      "brand": "SAA",
+      "mpn": "SAA-MONT406-CS",
+      "price_usd": 126.99,
+      "url": "https://www.montanaar15.com/products/saa-ar15-complete-forged-lower-receiver-w-m4-collapsing-stock-no-logo.html",
+      "image_url": null,
+      "specs": {
+        "caliber": "Multi",
+        "barrel_length_in": null,
+        "twist_rate": null,
+        "thread_pitch": null,
+        "handguard_system": null,
+        "handguard_length_in": null,
+        "optic_footprint": null,
+        "weight_oz": 32,
+        "overall_length_in": null,
+        "finish": "Matte Black Hard-coat Anodized"
+      },
+      "query": "AR-15 complete lower receiver",
+      "verified_at": "2026-12-19T13:09:23.059470+00:00"
+    },
+    {
+      "title": "Tacfire 5.56x45mm 16\" AR-15 Complete Upper Receiver",
+      "brand": "TacFire",
+      "mpn": null,
+      "price_usd": 274.99,
+      "url": "https://centerfiresystems.com/products/tacfire-5-56x45mm-16-ar-15-complete-upper-receiver",
+      "image_url": null,
+      "specs": {
+        "caliber": "5.56x45mm",
+        "barrel_length_in": 16,
         "twist_rate": null,
         "thread_pitch": null,
         "handguard_system": null,
@@ -21,76 +87,10 @@
         "optic_footprint": null,
         "weight_oz": null,
         "overall_length_in": null,
-        "finish": "Black"
+        "finish": null
       },
-      "query": "AR-15 complete lower receiver",
-      "verified_at": "2026-12-18T06:12:58.271028+00:00"
-    },
-    {
-      "title": "GLFA COMPLETE AR15 PISTOL LOWER RECEIVER BRACED BLACK",
-      "brand": "GREAT LAKES FIREARMS",
-      "mpn": "GL15BLK-CPB",
-      "price_usd": 137.74,
-      "url": "https://fastammo.com/products/glfa-complete-ar15-pistol-lower-receiver-braced-black",
-      "image_url": null,
-      "specs": {
-        "caliber": null,
-        "barrel_length_in": null,
-        "twist_rate": null,
-        "thread_pitch": null,
-        "handguard_system": null,
-        "handguard_length_in": null,
-        "optic_footprint": null,
-        "weight_oz": null,
-        "overall_length_in": null,
-        "finish": "Black"
-      },
-      "query": "AR-15 complete lower receiver",
-      "verified_at": "2026-12-18T06:12:58.632174+00:00"
-    },
-    {
-      "title": "Dirty Bird NOLO AR-15 Complete Lower Receiver",
-      "brand": "Dirty Bird",
-      "mpn": "D253",
-      "price_usd": 149.95,
-      "url": "https://ar15discounts.com/products/dirty-bird-nolo-ar-15-complete-lower-receiver/",
-      "image_url": null,
-      "specs": {
-        "caliber": "MULTI",
-        "barrel_length_in": null,
-        "twist_rate": null,
-        "thread_pitch": null,
-        "handguard_system": null,
-        "handguard_length_in": null,
-        "optic_footprint": null,
-        "weight_oz": 22,
-        "overall_length_in": null,
-        "finish": "Hard-coat anodized, MIL-8625 Type 3 Class 2"
-      },
-      "query": "AR-15 complete lower receiver",
-      "verified_at": "2026-12-18T06:12:58.809576+00:00"
-    },
-    {
-      "title": "Presma CH03 Ambidextrous Charging Handle for .223/5.56/9mm",
-      "brand": "Presma",
-      "mpn": "CH03B",
-      "price_usd": 14.95,
-      "url": "https://abcsportz.com/Presma-CH03-Ambidextrous-.223-/-5.56-/-9mm-Charging-Handle",
-      "image_url": null,
-      "specs": {
-        "caliber": ".223 / 5.56 / 9mm",
-        "barrel_length_in": null,
-        "twist_rate": null,
-        "thread_pitch": null,
-        "handguard_system": null,
-        "handguard_length_in": null,
-        "optic_footprint": null,
-        "weight_oz": null,
-        "overall_length_in": 7,
-        "finish": "Anodized matte black"
-      },
-      "query": "AR-15 ambidextrous charging handle",
-      "verified_at": "2026-12-18T06:15:52.186734+00:00"
+      "query": "5.56 upper receiver assembly",
+      "verified_at": "2026-12-19T13:13:41.710761+00:00"
     },
     {
       "title": "Ambidextrous Charging Handle .223/5.56/.300",
@@ -109,10 +109,10 @@
         "optic_footprint": null,
         "weight_oz": 1.44,
         "overall_length_in": null,
-        "finish": "Hard-coat anodized"
+        "finish": "hard-coat anodized"
       },
       "query": "AR-15 ambidextrous charging handle",
-      "verified_at": "2026-12-18T06:15:52.501554+00:00"
+      "verified_at": "2026-12-19T13:15:07.737341+00:00"
     },
     {
       "title": "AR-15 Ambidextrous Charging Handle \u2013 Black",
@@ -131,39 +131,17 @@
         "optic_footprint": null,
         "weight_oz": 1.6,
         "overall_length_in": null,
-        "finish": "Black"
+        "finish": null
       },
       "query": "AR-15 ambidextrous charging handle",
-      "verified_at": "2026-12-18T06:15:52.609334+00:00"
+      "verified_at": "2026-12-19T13:15:07.843345+00:00"
     },
     {
-      "title": "Presma CH04-S Ambidextrous 223/5.56/9mm Charging Handle",
-      "brand": "Presma",
-      "mpn": "CH04-S",
-      "price_usd": 18.95,
-      "url": "https://abcsportz.com/presma-inc-ambi-223-5-56-9mm-charging-handle-silver-ch04-s/",
-      "image_url": null,
-      "specs": {
-        "caliber": "223/5.56/9mm",
-        "barrel_length_in": null,
-        "twist_rate": null,
-        "thread_pitch": null,
-        "handguard_system": null,
-        "handguard_length_in": null,
-        "optic_footprint": null,
-        "weight_oz": null,
-        "overall_length_in": null,
-        "finish": "Silver"
-      },
-      "query": "AR-15 ambidextrous charging handle",
-      "verified_at": "2026-12-18T06:15:53.091972+00:00"
-    },
-    {
-      "title": "EOTech 512.A65 Holographic Weapon Sight",
-      "brand": "EOTech",
-      "mpn": "512.A65",
-      "price_usd": 399.98,
-      "url": "https://botach.com/eotech-512-a65-holographic-weapon-sight/",
+      "title": "AR-15 Ambidextrous Style 2 Charging Handle",
+      "brand": "Durkin Tactical",
+      "mpn": "CHH-15-000-00-005",
+      "price_usd": 19.79,
+      "url": "https://www.durkintactical.com/product/ambidextrous-charging-handle/",
       "image_url": null,
       "specs": {
         "caliber": null,
@@ -173,149 +151,39 @@
         "handguard_system": null,
         "handguard_length_in": null,
         "optic_footprint": null,
-        "weight_oz": 11.5,
-        "overall_length_in": 5.6,
-        "finish": "Matte Black"
-      },
-      "query": "EOTech holographic sight",
-      "verified_at": "2026-12-18T06:18:00.639234+00:00"
-    },
-    {
-      "title": "EOTECH XPS2 Holographic Weapon Sight - Black",
-      "brand": "EOTech",
-      "mpn": "XPS2-0",
-      "price_usd": 547.39,
-      "url": "https://www.kygunco.com/product/eotech-xps2-0-xps2-holographic-weapon-sight-black",
-      "image_url": null,
-      "specs": {
-        "caliber": null,
-        "barrel_length_in": null,
-        "twist_rate": null,
-        "thread_pitch": null,
-        "handguard_system": null,
-        "handguard_length_in": null,
-        "optic_footprint": null,
-        "weight_oz": null,
-        "overall_length_in": 3.8,
-        "finish": "Matte Black"
-      },
-      "query": "EOTech holographic sight",
-      "verified_at": "2026-12-18T06:18:01.604591+00:00"
-    },
-    {
-      "title": "EOTECH HOLOGRAPHIC SIGHT 1 MOA DOT",
-      "brand": "EOTech",
-      "mpn": "XPS2-1",
-      "price_usd": 557.75,
-      "url": "https://www.kygunco.com/product/eotech-xps2-1-holographic-sight-1-moa-dot",
-      "image_url": null,
-      "specs": {
-        "caliber": null,
-        "barrel_length_in": null,
-        "twist_rate": null,
-        "thread_pitch": null,
-        "handguard_system": null,
-        "handguard_length_in": null,
-        "optic_footprint": null,
-        "weight_oz": 8.0,
-        "overall_length_in": 3.75,
-        "finish": "Non Reflective black hard coat"
-      },
-      "query": "EOTech holographic sight",
-      "verified_at": "2026-12-18T06:18:02.060369+00:00"
-    },
-    {
-      "title": "EOTECH XPS2 68/2 MOA Tactical Holographic Red Dot | FDE",
-      "brand": "EOTech",
-      "mpn": "XPS2-2TAN",
-      "price_usd": 584.43,
-      "url": "https://www.kygunco.com/product/eotech-xps2-2tan-tactical-holographic-red-68moa-ring-tan",
-      "image_url": null,
-      "specs": {
-        "caliber": null,
-        "barrel_length_in": null,
-        "twist_rate": null,
-        "thread_pitch": null,
-        "handguard_system": null,
-        "handguard_length_in": null,
-        "optic_footprint": null,
-        "weight_oz": null,
-        "overall_length_in": null,
-        "finish": "Tan"
-      },
-      "query": "EOTech holographic sight",
-      "verified_at": "2026-12-18T06:18:03.135129+00:00"
-    },
-    {
-      "title": "Presma 13\" M-LOK Handguard - Shark Forend - 223/5.56",
-      "brand": "Presma",
-      "mpn": "UMMARD13",
-      "price_usd": 55.95,
-      "url": "https://abcsportz.com/presma-13-m-lok-handguard-shark-forend-223-5-56-ummard13/",
-      "image_url": null,
-      "specs": {
-        "caliber": ".223/5.56",
-        "barrel_length_in": null,
-        "twist_rate": null,
-        "thread_pitch": null,
-        "handguard_system": "M-LOK",
-        "handguard_length_in": 13,
-        "optic_footprint": null,
-        "weight_oz": null,
+        "weight_oz": 1.76,
         "overall_length_in": null,
         "finish": null
       },
-      "query": "13 inch M-LOK handguard rail",
-      "verified_at": "2026-12-18T06:20:23.071461+00:00"
+      "query": "AR-15 ambidextrous charging handle",
+      "verified_at": "2026-12-19T13:15:08.087691+00:00"
     },
     {
-      "title": "AR-15 223/5.56 13\" Super Light Slim Free Float M-LOK Handguards with Partial Top Rail - Black",
-      "brand": "MCS",
-      "mpn": "MMARB13",
-      "price_usd": 59.99,
-      "url": "https://mcsgearup.com/ar-15-223-5-56-13-super-light-slim-free-float-m-lok-handguards-with-partial-top-rail-black/",
-      "image_url": null,
-      "specs": {
-        "caliber": "223/5.56",
-        "barrel_length_in": null,
-        "twist_rate": null,
-        "thread_pitch": null,
-        "handguard_system": "M-LOK",
-        "handguard_length_in": 13,
-        "optic_footprint": null,
-        "weight_oz": 11,
-        "overall_length_in": 13,
-        "finish": "black anodized"
-      },
-      "query": "13 inch M-LOK handguard rail",
-      "verified_at": "2026-12-18T06:20:23.656374+00:00"
-    },
-    {
-      "title": "Bowden Tactical J1376013 13\" AR-15 Air-Rail Handguard, M-LOK, Black",
-      "brand": "Bowden Tactical",
-      "mpn": "J1376013",
-      "price_usd": 78.0,
-      "url": "https://www.lockedloaded.com/bowden-tactical-j1376013-air-rail-standard-13-fft",
+      "title": "EOTech 518-0 Holographic Sight - Circle Dot",
+      "brand": "EOTech",
+      "mpn": "518.A65",
+      "price_usd": 645.0,
+      "url": "https://www.primaryarms.com/eotech-518-a65-holographic-weapon-sight-518-a65",
       "image_url": null,
       "specs": {
         "caliber": null,
         "barrel_length_in": null,
         "twist_rate": null,
         "thread_pitch": null,
-        "handguard_system": "M-LOK",
-        "handguard_length_in": 13,
+        "handguard_system": null,
+        "handguard_length_in": null,
         "optic_footprint": null,
-        "weight_oz": null,
-        "overall_length_in": null,
-        "finish": "Black"
+        "weight_oz": 13.8,
+        "overall_length_in": 5.6,
+        "finish": "Hardcoat Anodized"
       },
-      "query": "13 inch M-LOK handguard rail",
-      "verified_at": "2026-12-18T06:20:24.069904+00:00"
+      "query": "EOTech holographic sight",
+      "verified_at": "2026-12-19T13:17:18.740799+00:00"
     },
     {
       "title": "13\" M-LOK Free-Float Handguard",
       "brand": null,
-      "mpn": "EFGH2613",
+      "mpn": null,
       "price_usd": 79.95,
       "url": "https://patriotarmsandsupply.com/13-m-lok-free-float-handguard/",
       "image_url": null,
@@ -332,14 +200,36 @@
         "finish": "Hard-coat anodized black"
       },
       "query": "13 inch M-LOK handguard rail",
-      "verified_at": "2026-12-18T06:20:24.601026+00:00"
+      "verified_at": "2026-12-19T13:19:50.145605+00:00"
     },
     {
-      "title": "Next Level NLX550 13 In MLOK Handguard Black",
-      "brand": "Next Level Armament",
-      "mpn": "NLX550",
-      "price_usd": 97.85,
-      "url": "https://www.lockedloaded.com/next-level-13-mlok-handguard-black",
+      "title": "Expo Arms Free Float AR-15 Handguard With Anti-Rotation Tabs - M-LOK - 13\"",
+      "brand": "Expo Arms",
+      "mpn": "XP-GUARD13-BLK",
+      "price_usd": 84.99,
+      "url": "https://www.primaryarms.com/expo-arms-m-lok-handguard-black-13",
+      "image_url": null,
+      "specs": {
+        "caliber": null,
+        "barrel_length_in": null,
+        "twist_rate": null,
+        "thread_pitch": null,
+        "handguard_system": "M-LOK",
+        "handguard_length_in": 13,
+        "optic_footprint": null,
+        "weight_oz": 10.8,
+        "overall_length_in": null,
+        "finish": "Hardcoat Anodized"
+      },
+      "query": "13 inch M-LOK handguard rail",
+      "verified_at": "2026-12-19T13:19:50.329277+00:00"
+    },
+    {
+      "title": "Timber Creek Enforcer 13 Inch Hand Guard M-LOK, Black",
+      "brand": "Timber Creek",
+      "mpn": "M E13 HG BL",
+      "price_usd": 85.5,
+      "url": "https://www.sportsmansoutdoorsuperstore.com/products2.cfm/ID/305012/me13hgbl/timber-creek-enforcer-13-inch-hand-guard-m-lok,-black",
       "image_url": null,
       "specs": {
         "caliber": null,
@@ -351,10 +241,54 @@
         "optic_footprint": null,
         "weight_oz": null,
         "overall_length_in": null,
-        "finish": "Black"
+        "finish": null
       },
       "query": "13 inch M-LOK handguard rail",
-      "verified_at": "2026-12-18T06:20:24.992442+00:00"
+      "verified_at": "2026-12-19T13:19:50.537121+00:00"
+    },
+    {
+      "title": "AR15 MLOK Handguard - 13\"",
+      "brand": "KAK Industry",
+      "mpn": "MO-441-1010-006",
+      "price_usd": 109.95,
+      "url": "https://kakindustry.com/mlok-handguard-13-inch",
+      "image_url": null,
+      "specs": {
+        "caliber": null,
+        "barrel_length_in": null,
+        "twist_rate": null,
+        "thread_pitch": null,
+        "handguard_system": "M-LOK",
+        "handguard_length_in": 13,
+        "optic_footprint": null,
+        "weight_oz": 14.6,
+        "overall_length_in": 13,
+        "finish": "Hard coat anodized"
+      },
+      "query": "13 inch M-LOK handguard rail",
+      "verified_at": "2026-12-19T13:19:51.023446+00:00"
+    },
+    {
+      "title": "Battle Arms BADWH13MLOK 13\" M-LOK Free-Float Handguard 6061-T6 Aluminum",
+      "brand": "Battle Arms Development",
+      "mpn": "BAD-WH-HG-MLOK-13",
+      "price_usd": 123.95,
+      "url": "https://www.lockedloaded.com/battle-arms-development-13-workhorse-rail-mlok-free-float-fits-ar-rifles",
+      "image_url": null,
+      "specs": {
+        "caliber": null,
+        "barrel_length_in": null,
+        "twist_rate": null,
+        "thread_pitch": null,
+        "handguard_system": "M-LOK",
+        "handguard_length_in": 13,
+        "optic_footprint": null,
+        "weight_oz": null,
+        "overall_length_in": null,
+        "finish": "Anodized"
+      },
+      "query": "13 inch M-LOK handguard rail",
+      "verified_at": "2026-12-19T13:19:51.362017+00:00"
     }
   ]
 }
