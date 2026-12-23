@@ -517,14 +517,14 @@
     "verified_at": "2026-12-18T06:12:58.809576+00:00"
   },
   "presma:ch03b": {
-    "title": "Presma CH03 Ambidextrous Charging Handle for .223/5.56/9mm \u2013 Durable Black Design with Non-Slip Edges & Gas Diversion",
+    "title": "Presma CH03 Ambidextrous .223 / 5.56 / 9mm Charging Handle",
     "brand": "Presma",
     "mpn": "CH03B",
     "price_usd": 14.95,
     "url": "https://abcsportz.com/Presma-CH03-Ambidextrous-.223-/-5.56-/-9mm-Charging-Handle",
     "image_url": null,
     "specs": {
-      "caliber": ".223/5.56/9mm",
+      "caliber": ".223 / 5.56 / 9mm",
       "barrel_length_in": null,
       "twist_rate": null,
       "thread_pitch": null,
@@ -536,7 +536,7 @@
       "finish": "Anodized matte black"
     },
     "query": "AR-15 ambidextrous charging handle",
-    "verified_at": "2026-12-22T13:32:55.861738+00:00"
+    "verified_at": "2026-12-23T13:33:21.273503+00:00"
   },
   "durkin tactical:chh1500000004": {
     "title": "Ambidextrous Charging Handle .223/5.56/.300",
@@ -751,12 +751,12 @@
       "handguard_system": "M-LOK",
       "handguard_length_in": 13,
       "optic_footprint": null,
-      "weight_oz": 5.5,
+      "weight_oz": 9.12,
       "overall_length_in": 13,
-      "finish": "Type III Class 2 black hard-coat anodized"
+      "finish": null
     },
     "query": "13 inch M-LOK handguard rail",
-    "verified_at": "2026-12-22T13:37:55.206409+00:00"
+    "verified_at": "2026-12-23T13:38:20.847424+00:00"
   },
   "efgh2613": {
     "title": "13\" M-LOK Free-Float Handguard",
@@ -774,11 +774,11 @@
       "handguard_length_in": 13,
       "optic_footprint": null,
       "weight_oz": null,
-      "overall_length_in": null,
-      "finish": "Hard-coat anodized black"
+      "overall_length_in": 13,
+      "finish": "Type III hard-coat anodized"
     },
     "query": "13 inch M-LOK handguard rail",
-    "verified_at": "2026-12-18T06:20:24.601026+00:00"
+    "verified_at": "2026-12-23T13:38:21.440749+00:00"
   },
   "next level armament:nlx550": {
     "title": "Next Level NLX550 13 In MLOK Handguard Black",
@@ -796,11 +796,11 @@
       "handguard_length_in": 13,
       "optic_footprint": null,
       "weight_oz": null,
-      "overall_length_in": null,
+      "overall_length_in": 13,
       "finish": "Black"
     },
     "query": "13 inch M-LOK handguard rail",
-    "verified_at": "2026-12-22T13:37:55.905037+00:00"
+    "verified_at": "2026-12-23T13:38:21.963972+00:00"
   },
   "saa:saamont406lppl": {
     "title": "SAA AR15 Complete FORGED Lower Receiver w/ KAK Pistol Tube - NO-LOGO",
@@ -1263,5 +1263,71 @@
     },
     "query": "EOTech holographic sight",
     "verified_at": "2026-12-22T13:35:56.595174+00:00"
+  },
+  "tacfire:mar092a": {
+    "title": "TacFire MAR092A AR15 Ambidextrous Charging Handle Black Anodized Aluminum",
+    "brand": "TacFire",
+    "mpn": "MAR092A",
+    "price_usd": 11.33,
+    "url": "https://www.lockedloaded.com/tacfire-ar15-ambidextrous-charging-handle-ar-15-black-hardcoat-anodized-aluminum",
+    "image_url": null,
+    "specs": {
+      "caliber": null,
+      "barrel_length_in": null,
+      "twist_rate": null,
+      "thread_pitch": null,
+      "handguard_system": null,
+      "handguard_length_in": null,
+      "optic_footprint": null,
+      "weight_oz": 1.5,
+      "overall_length_in": 8.5,
+      "finish": "Black Hardcoat Anodized"
+    },
+    "query": "AR-15 ambidextrous charging handle",
+    "verified_at": "2026-12-23T13:33:16.699279+00:00"
+  },
+  "guntec usa:chargeambi": {
+    "title": "Guntec AR-15 Charging Handle w/Ambidextrous Latch, Black",
+    "brand": "Guntec USA",
+    "mpn": "CHARGE-AMBI",
+    "price_usd": 12.45,
+    "url": "https://www.firearmspartshop.com/product/guntec-ar-15-charging-handle-w-ambidextrous-latch-black/",
+    "image_url": null,
+    "specs": {
+      "caliber": ".223 Rem, 5.56x45mm",
+      "barrel_length_in": null,
+      "twist_rate": null,
+      "thread_pitch": null,
+      "handguard_system": null,
+      "handguard_length_in": null,
+      "optic_footprint": null,
+      "weight_oz": null,
+      "overall_length_in": null,
+      "finish": "Black"
+    },
+    "query": "AR-15 ambidextrous charging handle",
+    "verified_at": "2026-12-23T13:33:20.497969+00:00"
+  },
+  "eotech:xps22": {
+    "title": "EOTech XPS2-2 Holographic Sight - Circle Dot with BDC",
+    "brand": "EOTech",
+    "mpn": "XPS2-2",
+    "price_usd": 645.0,
+    "url": "https://www.primaryarms.com/eotech-xps2-2-holographic-weapon-sight",
+    "image_url": null,
+    "specs": {
+      "caliber": null,
+      "barrel_length_in": null,
+      "twist_rate": null,
+      "thread_pitch": null,
+      "handguard_system": null,
+      "handguard_length_in": null,
+      "optic_footprint": null,
+      "weight_oz": 9,
+      "overall_length_in": 3.8,
+      "finish": "Hardcoat Anodized"
+    },
+    "query": "EOTech holographic sight",
+    "verified_at": "2026-12-23T13:36:45.191570+00:00"
   }
 }
