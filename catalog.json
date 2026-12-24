@@ -553,12 +553,12 @@
       "handguard_system": null,
       "handguard_length_in": null,
       "optic_footprint": null,
-      "weight_oz": 1.44,
+      "weight_oz": null,
       "overall_length_in": null,
-      "finish": "hard-coat anodized"
+      "finish": "Hard-coat anodized"
     },
     "query": "AR-15 ambidextrous charging handle",
-    "verified_at": "2026-12-19T13:15:07.737341+00:00"
+    "verified_at": "2026-12-24T13:31:05.946481+00:00"
   },
   "durkin tactical:chh1500000021": {
     "title": "AR-15 Ambidextrous Charging Handle \u2013 Black",
@@ -575,12 +575,12 @@
       "handguard_system": null,
       "handguard_length_in": null,
       "optic_footprint": null,
-      "weight_oz": 1.6,
+      "weight_oz": null,
       "overall_length_in": null,
-      "finish": null
+      "finish": "Black"
     },
     "query": "AR-15 ambidextrous charging handle",
-    "verified_at": "2026-12-22T13:32:58.729485+00:00"
+    "verified_at": "2026-12-24T13:31:06.189077+00:00"
   },
   "presma:ch04s": {
     "title": "Presma CH04-S Ambidextrous 223/5.56/9mm Charging Handle",
@@ -672,7 +672,7 @@
   },
   "eotech:xps22tan": {
     "title": "EOTECH XPS2 68/2 MOA Tactical Holographic Red Dot | FDE",
-    "brand": "EOTech",
+    "brand": "EOTECH",
     "mpn": "XPS2-2TAN",
     "price_usd": 584.43,
     "url": "https://www.kygunco.com/product/eotech-xps2-2tan-tactical-holographic-red-68moa-ring-tan",
@@ -690,7 +690,7 @@
       "finish": "Tan"
     },
     "query": "EOTech holographic sight",
-    "verified_at": "2026-12-18T06:18:03.135129+00:00"
+    "verified_at": "2026-12-24T13:33:55.774109+00:00"
   },
   "presma:ummard13": {
     "title": "Presma 13\" M-LOK Handguard - Shark Forend - 223/5.56",
@@ -700,7 +700,7 @@
     "url": "https://abcsportz.com/presma-13-m-lok-handguard-shark-forend-223-5-56-ummard13/",
     "image_url": null,
     "specs": {
-      "caliber": ".223/5.56",
+      "caliber": null,
       "barrel_length_in": null,
       "twist_rate": null,
       "thread_pitch": null,
@@ -712,7 +712,7 @@
       "finish": null
     },
     "query": "13 inch M-LOK handguard rail",
-    "verified_at": "2026-12-18T06:20:23.071461+00:00"
+    "verified_at": "2026-12-24T13:36:17.661428+00:00"
   },
   "mcs:mmarb13": {
     "title": "AR-15 223/5.56 13\" Super Light Slim Free Float M-LOK Handguards with Partial Top Rail - Black",
@@ -1329,5 +1329,115 @@
     },
     "query": "EOTech holographic sight",
     "verified_at": "2026-12-23T13:36:45.191570+00:00"
+  },
+  "tacfire:mar092s3": {
+    "title": "TacFire MAR092S3 Charging Handle Black Aluminum Ambidextrous",
+    "brand": "TacFire",
+    "mpn": "MAR092S3",
+    "price_usd": 13.0,
+    "url": "https://ammocitysupply.com/products/tacfire-mar092s3-charging-handle-black-aluminum-ambidextrous.html",
+    "image_url": null,
+    "specs": {
+      "caliber": null,
+      "barrel_length_in": null,
+      "twist_rate": null,
+      "thread_pitch": null,
+      "handguard_system": null,
+      "handguard_length_in": null,
+      "optic_footprint": null,
+      "weight_oz": null,
+      "overall_length_in": null,
+      "finish": "Black"
+    },
+    "query": "AR-15 ambidextrous charging handle",
+    "verified_at": "2026-12-24T13:31:05.516064+00:00"
+  },
+  "eotech:xps20grey": {
+    "title": "EOTECH XPS2 68 MOA Red Dot Holographic Sight - Grey",
+    "brand": "EOTECH",
+    "mpn": "XPS2-0GREY",
+    "price_usd": 565.19,
+    "url": "https://www.kygunco.com/product/eotech-xps2-0grey-xps2-holographic-sight-red-68-moa-1x-grey",
+    "image_url": null,
+    "specs": {
+      "caliber": null,
+      "barrel_length_in": null,
+      "twist_rate": null,
+      "thread_pitch": null,
+      "handguard_system": null,
+      "handguard_length_in": null,
+      "optic_footprint": null,
+      "weight_oz": 9,
+      "overall_length_in": 3.8,
+      "finish": "Hard Coat"
+    },
+    "query": "EOTech holographic sight",
+    "verified_at": "2026-12-24T13:33:55.550187+00:00"
+  },
+  "presma:marmp13": {
+    "title": "Presma 13\" AR-15 Super Light M-LOK Series Free Float Handguard with Partial Top Rail",
+    "brand": "Presma",
+    "mpn": "MARMP13",
+    "price_usd": 34.95,
+    "url": "https://abcsportz.com/presma-13-ar-15-super-light-m-lok-series-free-float-handguard-with-partial-top-rail-marmp13/",
+    "image_url": null,
+    "specs": {
+      "caliber": null,
+      "barrel_length_in": null,
+      "twist_rate": null,
+      "thread_pitch": null,
+      "handguard_system": "M-LOK",
+      "handguard_length_in": 13,
+      "optic_footprint": null,
+      "weight_oz": null,
+      "overall_length_in": null,
+      "finish": null
+    },
+    "query": "13 inch M-LOK handguard rail",
+    "verified_at": "2026-12-24T13:36:16.511535+00:00"
+  },
+  "presma:marm13": {
+    "title": "Presma AR-15 Super Light M-LOK Series Free Float Handguards, 13\"",
+    "brand": "Presma",
+    "mpn": "MARM13",
+    "price_usd": 36.95,
+    "url": "https://abcsportz.com/presma-ar-15-super-light-m-lok-series-free-float-handguards-13-marm13/",
+    "image_url": null,
+    "specs": {
+      "caliber": null,
+      "barrel_length_in": null,
+      "twist_rate": null,
+      "thread_pitch": null,
+      "handguard_system": "M-LOK",
+      "handguard_length_in": 13,
+      "optic_footprint": null,
+      "weight_oz": null,
+      "overall_length_in": null,
+      "finish": null
+    },
+    "query": "13 inch M-LOK handguard rail",
+    "verified_at": "2026-12-24T13:36:16.843415+00:00"
+  },
+  "presma:mmare13": {
+    "title": "Presma 13\" M-LOK Free Float Handguard for 223/5.56 Uppers",
+    "brand": "Presma",
+    "mpn": "MMARE13",
+    "price_usd": 38.95,
+    "url": "https://abcsportz.com/presma-13-m-lok-free-float-handguard-for-223-5-56-uppers-mmare13/",
+    "image_url": null,
+    "specs": {
+      "caliber": null,
+      "barrel_length_in": null,
+      "twist_rate": null,
+      "thread_pitch": null,
+      "handguard_system": "M-LOK",
+      "handguard_length_in": 13,
+      "optic_footprint": null,
+      "weight_oz": null,
+      "overall_length_in": null,
+      "finish": null
+    },
+    "query": "13 inch M-LOK handguard rail",
+    "verified_at": "2026-12-24T13:36:17.300285+00:00"
   }
 }
