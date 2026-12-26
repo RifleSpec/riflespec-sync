@@ -1,18 +1,62 @@
 {
-  "run_at": "2026-12-24T13:36:17.663059+00:00",
-  "total_catalog_products": 69,
+  "run_at": "2026-12-26T13:21:41.109352+00:00",
+  "total_catalog_products": 71,
   "added_or_updated": 9,
-  "rejected_candidates": 4,
+  "rejected_candidates": 7,
   "items": [
     {
-      "title": "TacFire MAR092S3 Charging Handle Black Aluminum Ambidextrous",
-      "brand": "TacFire",
-      "mpn": "MAR092S3",
-      "price_usd": 13.0,
-      "url": "https://ammocitysupply.com/products/tacfire-mar092s3-charging-handle-black-aluminum-ambidextrous.html",
+      "title": "One Horse AR-15 Complete Lower Receiver Multi Caliber",
+      "brand": "One Horse",
+      "mpn": "OH-CL01",
+      "price_usd": 172.02,
+      "url": "https://shootingsurplus.com/one-horse-ar-15-complete-lower-receiver-multi-caliber",
       "image_url": null,
       "specs": {
-        "caliber": null,
+        "caliber": "Multi Caliber",
+        "barrel_length_in": null,
+        "twist_rate": null,
+        "thread_pitch": null,
+        "handguard_system": null,
+        "handguard_length_in": null,
+        "optic_footprint": null,
+        "weight_oz": null,
+        "overall_length_in": null,
+        "finish": "Anodized"
+      },
+      "query": "AR-15 complete lower receiver",
+      "verified_at": "2026-12-26T13:13:26.784899+00:00"
+    },
+    {
+      "title": "DPMS AR-15 M4 Complete Lower with Panther Polished Trigger - Black",
+      "brand": "DPMS",
+      "mpn": "DP51655109502",
+      "price_usd": 189.95,
+      "url": "https://aerospacearms.com/dpms-ar-15-m4-complete-lower-with-panther-polished-trigger-black/",
+      "image_url": null,
+      "specs": {
+        "caliber": "Multi",
+        "barrel_length_in": null,
+        "twist_rate": null,
+        "thread_pitch": null,
+        "handguard_system": null,
+        "handguard_length_in": null,
+        "optic_footprint": null,
+        "weight_oz": null,
+        "overall_length_in": null,
+        "finish": "Hardcoat anodize, MIL-A-8625F, Type III, Class 2"
+      },
+      "query": "AR-15 complete lower receiver",
+      "verified_at": "2026-12-26T13:13:27.271059+00:00"
+    },
+    {
+      "title": "Great Lakes Firearms GL15 Lower Group AR-15 Receiver 5.56 NATO Adjustable Stock Black Billet Lower",
+      "brand": "Great Lakes Firearms",
+      "mpn": "GL15 BLK-C",
+      "price_usd": 199.0,
+      "url": "https://www.classicfirearms.com/great-lakes-firearms-ammo-ar-15-556mm/",
+      "image_url": null,
+      "specs": {
+        "caliber": "5.56 NATO",
         "barrel_length_in": null,
         "twist_rate": null,
         "thread_pitch": null,
@@ -23,8 +67,8 @@
         "overall_length_in": null,
         "finish": "Black"
       },
-      "query": "AR-15 ambidextrous charging handle",
-      "verified_at": "2026-12-24T13:31:05.516064+00:00"
+      "query": "AR-15 complete lower receiver",
+      "verified_at": "2026-12-26T13:13:28.225739+00:00"
     },
     {
       "title": "Ambidextrous Charging Handle .223/5.56/.300",
@@ -41,78 +85,12 @@
         "handguard_system": null,
         "handguard_length_in": null,
         "optic_footprint": null,
-        "weight_oz": null,
+        "weight_oz": 1.44,
         "overall_length_in": null,
         "finish": "Hard-coat anodized"
       },
       "query": "AR-15 ambidextrous charging handle",
-      "verified_at": "2026-12-24T13:31:05.946481+00:00"
-    },
-    {
-      "title": "AR-15 Ambidextrous Charging Handle \u2013 Black",
-      "brand": "Durkin Tactical",
-      "mpn": "CHH-15-000-00-021",
-      "price_usd": 17.99,
-      "url": "https://www.durkintactical.com/product/ar-15-ambidextrous-charging-handle-black/",
-      "image_url": null,
-      "specs": {
-        "caliber": null,
-        "barrel_length_in": null,
-        "twist_rate": null,
-        "thread_pitch": null,
-        "handguard_system": null,
-        "handguard_length_in": null,
-        "optic_footprint": null,
-        "weight_oz": null,
-        "overall_length_in": null,
-        "finish": "Black"
-      },
-      "query": "AR-15 ambidextrous charging handle",
-      "verified_at": "2026-12-24T13:31:06.189077+00:00"
-    },
-    {
-      "title": "EOTECH XPS2 68 MOA Red Dot Holographic Sight - Grey",
-      "brand": "EOTECH",
-      "mpn": "XPS2-0GREY",
-      "price_usd": 565.19,
-      "url": "https://www.kygunco.com/product/eotech-xps2-0grey-xps2-holographic-sight-red-68-moa-1x-grey",
-      "image_url": null,
-      "specs": {
-        "caliber": null,
-        "barrel_length_in": null,
-        "twist_rate": null,
-        "thread_pitch": null,
-        "handguard_system": null,
-        "handguard_length_in": null,
-        "optic_footprint": null,
-        "weight_oz": 9,
-        "overall_length_in": 3.8,
-        "finish": "Hard Coat"
-      },
-      "query": "EOTech holographic sight",
-      "verified_at": "2026-12-24T13:33:55.550187+00:00"
-    },
-    {
-      "title": "EOTECH XPS2 68/2 MOA Tactical Holographic Red Dot | FDE",
-      "brand": "EOTECH",
-      "mpn": "XPS2-2TAN",
-      "price_usd": 584.43,
-      "url": "https://www.kygunco.com/product/eotech-xps2-2tan-tactical-holographic-red-68moa-ring-tan",
-      "image_url": null,
-      "specs": {
-        "caliber": null,
-        "barrel_length_in": null,
-        "twist_rate": null,
-        "thread_pitch": null,
-        "handguard_system": null,
-        "handguard_length_in": null,
-        "optic_footprint": null,
-        "weight_oz": null,
-        "overall_length_in": null,
-        "finish": "Tan"
-      },
-      "query": "EOTech holographic sight",
-      "verified_at": "2026-12-24T13:33:55.774109+00:00"
+      "verified_at": "2026-12-26T13:17:43.540510+00:00"
     },
     {
       "title": "Presma 13\" AR-15 Super Light M-LOK Series Free Float Handguard with Partial Top Rail",
@@ -130,11 +108,11 @@
         "handguard_length_in": 13,
         "optic_footprint": null,
         "weight_oz": null,
-        "overall_length_in": null,
+        "overall_length_in": 13,
         "finish": null
       },
       "query": "13 inch M-LOK handguard rail",
-      "verified_at": "2026-12-24T13:36:16.511535+00:00"
+      "verified_at": "2026-12-26T13:21:39.293664+00:00"
     },
     {
       "title": "Presma AR-15 Super Light M-LOK Series Free Float Handguards, 13\"",
@@ -152,11 +130,11 @@
         "handguard_length_in": 13,
         "optic_footprint": null,
         "weight_oz": null,
-        "overall_length_in": null,
+        "overall_length_in": 13,
         "finish": null
       },
       "query": "13 inch M-LOK handguard rail",
-      "verified_at": "2026-12-24T13:36:16.843415+00:00"
+      "verified_at": "2026-12-26T13:21:39.702421+00:00"
     },
     {
       "title": "Presma 13\" M-LOK Free Float Handguard for 223/5.56 Uppers",
@@ -166,7 +144,7 @@
       "url": "https://abcsportz.com/presma-13-m-lok-free-float-handguard-for-223-5-56-uppers-mmare13/",
       "image_url": null,
       "specs": {
-        "caliber": null,
+        "caliber": ".223/5.56",
         "barrel_length_in": null,
         "twist_rate": null,
         "thread_pitch": null,
@@ -174,11 +152,11 @@
         "handguard_length_in": 13,
         "optic_footprint": null,
         "weight_oz": null,
-        "overall_length_in": null,
+        "overall_length_in": 13,
         "finish": null
       },
       "query": "13 inch M-LOK handguard rail",
-      "verified_at": "2026-12-24T13:36:17.300285+00:00"
+      "verified_at": "2026-12-26T13:21:40.068081+00:00"
     },
     {
       "title": "Presma 13\" M-LOK Handguard - Shark Forend - 223/5.56",
@@ -186,6 +164,28 @@
       "mpn": "UMMARD13",
       "price_usd": 55.95,
       "url": "https://abcsportz.com/presma-13-m-lok-handguard-shark-forend-223-5-56-ummard13/",
+      "image_url": null,
+      "specs": {
+        "caliber": ".223/5.56",
+        "barrel_length_in": null,
+        "twist_rate": null,
+        "thread_pitch": null,
+        "handguard_system": "M-LOK",
+        "handguard_length_in": 13,
+        "optic_footprint": null,
+        "weight_oz": null,
+        "overall_length_in": 13,
+        "finish": null
+      },
+      "query": "13 inch M-LOK handguard rail",
+      "verified_at": "2026-12-26T13:21:40.539097+00:00"
+    },
+    {
+      "title": "13\" M-LOK Free-Float Handguard",
+      "brand": null,
+      "mpn": "EFGH2613",
+      "price_usd": 79.95,
+      "url": "https://patriotarmsandsupply.com/13-m-lok-free-float-handguard/",
       "image_url": null,
       "specs": {
         "caliber": null,
@@ -196,11 +196,11 @@
         "handguard_length_in": 13,
         "optic_footprint": null,
         "weight_oz": null,
-        "overall_length_in": null,
-        "finish": null
+        "overall_length_in": 13,
+        "finish": "Hard-coat anodized black"
       },
       "query": "13 inch M-LOK handguard rail",
-      "verified_at": "2026-12-24T13:36:17.661428+00:00"
+      "verified_at": "2026-12-26T13:21:41.107686+00:00"
     }
   ]
 }
