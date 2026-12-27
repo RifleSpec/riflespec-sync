@@ -575,12 +575,12 @@
       "handguard_system": null,
       "handguard_length_in": null,
       "optic_footprint": null,
-      "weight_oz": null,
+      "weight_oz": 1.6,
       "overall_length_in": null,
       "finish": "Black"
     },
     "query": "AR-15 ambidextrous charging handle",
-    "verified_at": "2026-12-24T13:31:06.189077+00:00"
+    "verified_at": "2026-12-27T13:19:46.754144+00:00"
   },
   "presma:ch04s": {
     "title": "Presma CH04-S Ambidextrous 223/5.56/9mm Charging Handle",
