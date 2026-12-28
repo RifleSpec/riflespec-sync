@@ -517,7 +517,7 @@
     "verified_at": "2026-12-18T06:12:58.809576+00:00"
   },
   "presma:ch03b": {
-    "title": "Presma CH03 Ambidextrous .223 / 5.56 / 9mm Charging Handle",
+    "title": "Presma CH03 Ambidextrous Charging Handle for .223/5.56/9mm",
     "brand": "Presma",
     "mpn": "CH03B",
     "price_usd": 14.95,
@@ -536,7 +536,7 @@
       "finish": "Anodized matte black"
     },
     "query": "AR-15 ambidextrous charging handle",
-    "verified_at": "2026-12-23T13:33:21.273503+00:00"
+    "verified_at": "2026-12-28T13:38:38.662535+00:00"
   },
   "durkin tactical:chh1500000004": {
     "title": "Ambidextrous Charging Handle .223/5.56/.300",
@@ -1001,7 +1001,7 @@
     "verified_at": "2026-12-19T13:19:50.537121+00:00"
   },
   "kak industry:mo4411010006": {
-    "title": "AR15 MLOK Handguard - 13\"",
+    "title": "KAK Industry AR15 MLOK Handguard - 13\"",
     "brand": "KAK Industry",
     "mpn": "MO-441-1010-006",
     "price_usd": 109.95,
@@ -1020,7 +1020,7 @@
       "finish": "Hard coat anodized"
     },
     "query": "13 inch M-LOK handguard rail",
-    "verified_at": "2026-12-19T13:19:51.023446+00:00"
+    "verified_at": "2026-12-28T13:43:50.851887+00:00"
   },
   "battle arms development:badwhhgmlok13": {
     "title": "Battle Arms BADWH13MLOK 13\" M-LOK Free-Float Handguard 6061-T6 Aluminum",
@@ -1169,12 +1169,12 @@
       "handguard_system": null,
       "handguard_length_in": null,
       "optic_footprint": null,
-      "weight_oz": null,
-      "overall_length_in": null,
-      "finish": null
+      "weight_oz": 8,
+      "overall_length_in": 3.75,
+      "finish": "Non Reflective black with hard coat finish"
     },
     "query": "EOTech holographic sight",
-    "verified_at": "2026-12-21T13:42:46.997181+00:00"
+    "verified_at": "2026-12-28T13:41:56.974502+00:00"
   },
   "eotech xps2 holographic weapon sight black": {
     "title": "EOTECH XPS2 Holographic Weapon Sight - Black",
@@ -1199,7 +1199,7 @@
     "verified_at": "2026-12-21T13:42:47.398134+00:00"
   },
   "tiger rock inc:chambist": {
-    "title": "Tiger Rock Inc. CH-AMBI-ST AR-15 Ambidextrous Charging Handle \u2013 Durable 6061 T6 Aluminum, Black, Easy Installation",
+    "title": "Tiger Rock Inc. CH-AMBI-ST AR-15 Ambidextrous Charging Handle",
     "brand": "Tiger Rock Inc",
     "mpn": "CH-AMBI-ST",
     "price_usd": 16.95,
@@ -1218,7 +1218,7 @@
       "finish": "Type III hard-coat anodized black"
     },
     "query": "AR-15 ambidextrous charging handle",
-    "verified_at": "2026-12-22T13:32:56.770052+00:00"
+    "verified_at": "2026-12-28T13:38:39.128456+00:00"
   },
   "eotech:exps20": {
     "title": "EOTech EXPS2-0 HWS",
@@ -1483,5 +1483,115 @@
     },
     "query": "AR-15 complete lower receiver",
     "verified_at": "2026-12-26T13:13:28.225739+00:00"
+  },
+  "tacfire:bu55616": {
+    "title": "TacFire BU55616 Rifle Upper 5.56 NATO 16\" Black Nitride M-LOK Receiver",
+    "brand": "TacFire",
+    "mpn": "BU55616",
+    "price_usd": 296.31,
+    "url": "https://www.lockedloaded.com/tacfire-bu-556-16-rifle-upper-assembly-5-56x45mm-nato-caliber-with-16-black-nitride-barrel-black-anodized-7075-t6-aluminum-receiver-m-lok-handguard-for-ar-platform-includes-bolt-carrier-group",
+    "image_url": null,
+    "specs": {
+      "caliber": "5.56x45mm NATO",
+      "barrel_length_in": 16,
+      "twist_rate": null,
+      "thread_pitch": null,
+      "handguard_system": "M-LOK",
+      "handguard_length_in": null,
+      "optic_footprint": null,
+      "weight_oz": null,
+      "overall_length_in": 26.25,
+      "finish": "Black Anodized"
+    },
+    "query": "5.56 upper receiver assembly",
+    "verified_at": "2026-12-28T13:37:07.270600+00:00"
+  },
+  "e. arthur brown company:127chambist": {
+    "title": "AR-15 Ambidextrous Charging Handle Black",
+    "brand": "E. Arthur Brown Company",
+    "mpn": "127-CH-AMBI-ST",
+    "price_usd": 16.95,
+    "url": "https://eabco.com/ar-15-ambidextrous-charging-handle-black/",
+    "image_url": null,
+    "specs": {
+      "caliber": null,
+      "barrel_length_in": null,
+      "twist_rate": null,
+      "thread_pitch": null,
+      "handguard_system": null,
+      "handguard_length_in": null,
+      "optic_footprint": null,
+      "weight_oz": null,
+      "overall_length_in": null,
+      "finish": "Anodized black"
+    },
+    "query": "AR-15 ambidextrous charging handle",
+    "verified_at": "2026-12-28T13:38:39.535740+00:00"
+  },
+  "eotech xps2 68 2 moa tactical holographic red dot fde": {
+    "title": "EOTECH XPS2 68/2 MOA Tactical Holographic Red Dot | FDE",
+    "brand": "EOTech",
+    "mpn": null,
+    "price_usd": 584.43,
+    "url": "https://www.kygunco.com/product/eotech-xps2-2tan-tactical-holographic-red-68moa-ring-tan",
+    "image_url": null,
+    "specs": {
+      "caliber": null,
+      "barrel_length_in": null,
+      "twist_rate": null,
+      "thread_pitch": null,
+      "handguard_system": null,
+      "handguard_length_in": null,
+      "optic_footprint": null,
+      "weight_oz": null,
+      "overall_length_in": null,
+      "finish": "Tan"
+    },
+    "query": "EOTech holographic sight",
+    "verified_at": "2026-12-28T13:41:57.324708+00:00"
+  },
+  "eotech exps2 0 holographic weapons sight black tan": {
+    "title": "EOTECH EXPS2-0 Holographic Weapons Sight Black & Tan",
+    "brand": "EOTech",
+    "mpn": null,
+    "price_usd": 598.98,
+    "url": "https://www.kygunco.com/product/eotech-exps2-0-holographic-weapons-sight-black-tan",
+    "image_url": null,
+    "specs": {
+      "caliber": null,
+      "barrel_length_in": null,
+      "twist_rate": null,
+      "thread_pitch": null,
+      "handguard_system": null,
+      "handguard_length_in": null,
+      "optic_footprint": "Picatinny",
+      "weight_oz": null,
+      "overall_length_in": 3.6,
+      "finish": "Black and tan"
+    },
+    "query": "EOTech holographic sight",
+    "verified_at": "2026-12-28T13:41:57.571649+00:00"
+  },
+  "tacfire:hg2613": {
+    "title": "TacFire M-LOK Free Float Handguard 13\" Black",
+    "brand": "TacFire",
+    "mpn": "HG26-13",
+    "price_usd": 33.25,
+    "url": "https://fastammo.com/products/tacfire-m-lok-free-float-handguard-13-black",
+    "image_url": null,
+    "specs": {
+      "caliber": null,
+      "barrel_length_in": null,
+      "twist_rate": null,
+      "thread_pitch": null,
+      "handguard_system": "M-LOK",
+      "handguard_length_in": 13,
+      "optic_footprint": null,
+      "weight_oz": null,
+      "overall_length_in": null,
+      "finish": "Black"
+    },
+    "query": "13 inch M-LOK handguard rail",
+    "verified_at": "2026-12-28T13:43:47.964623+00:00"
   }
 }
