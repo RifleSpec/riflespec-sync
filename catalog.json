@@ -517,14 +517,14 @@
     "verified_at": "2026-12-18T06:12:58.809576+00:00"
   },
   "presma:ch03b": {
-    "title": "Presma CH03 Ambidextrous Charging Handle for .223/5.56/9mm",
+    "title": "Presma CH03 Ambidextrous Charging Handle for .223/5.56/9mm \u2013 Durable Black Design with Non-Slip Edges & Gas Diversion",
     "brand": "Presma",
     "mpn": "CH03B",
     "price_usd": 14.95,
     "url": "https://abcsportz.com/Presma-CH03-Ambidextrous-.223-/-5.56-/-9mm-Charging-Handle",
     "image_url": null,
     "specs": {
-      "caliber": ".223 / 5.56 / 9mm",
+      "caliber": null,
       "barrel_length_in": null,
       "twist_rate": null,
       "thread_pitch": null,
@@ -536,7 +536,7 @@
       "finish": "Anodized matte black"
     },
     "query": "AR-15 ambidextrous charging handle",
-    "verified_at": "2026-12-28T13:38:38.662535+00:00"
+    "verified_at": "2026-12-30T13:32:58.865287+00:00"
   },
   "durkin tactical:chh1500000004": {
     "title": "Ambidextrous Charging Handle .223/5.56/.300",
@@ -555,10 +555,10 @@
       "optic_footprint": null,
       "weight_oz": 1.44,
       "overall_length_in": null,
-      "finish": "hard-coat anodized"
+      "finish": "Hard-coat anodized"
     },
     "query": "AR-15 ambidextrous charging handle",
-    "verified_at": "2026-12-29T13:33:23.271323+00:00"
+    "verified_at": "2026-12-30T13:32:59.582726+00:00"
   },
   "durkin tactical:chh1500000021": {
     "title": "AR-15 Ambidextrous Charging Handle \u2013 Black",
@@ -618,13 +618,13 @@
       "thread_pitch": null,
       "handguard_system": null,
       "handguard_length_in": null,
-      "optic_footprint": "Picatinny/Weaver",
-      "weight_oz": 11.5,
+      "optic_footprint": null,
+      "weight_oz": null,
       "overall_length_in": 5.6,
       "finish": "Black"
     },
     "query": "EOTech holographic sight",
-    "verified_at": "2026-12-29T13:37:09.471802+00:00"
+    "verified_at": "2026-12-30T13:35:26.357099+00:00"
   },
   "eotech:xps20": {
     "title": "EOTECH XPS2 Holographic Weapon Sight - Black",
@@ -1309,11 +1309,11 @@
     "verified_at": "2026-12-23T13:33:20.497969+00:00"
   },
   "eotech:xps22": {
-    "title": "EOTech XPS2-2 Holographic Sight - Circle Dot with BDC",
+    "title": "XPS2 | Circle 2 Dot | Black | Holographic Sight",
     "brand": "EOTech",
     "mpn": "XPS2-2",
-    "price_usd": 645.0,
-    "url": "https://www.primaryarms.com/eotech-xps2-2-holographic-weapon-sight",
+    "price_usd": 599.0,
+    "url": "https://www.recoilgunworks.com/xps2-circle-2-dot-black-holographic-sight/",
     "image_url": null,
     "specs": {
       "caliber": null,
@@ -1323,12 +1323,12 @@
       "handguard_system": null,
       "handguard_length_in": null,
       "optic_footprint": null,
-      "weight_oz": 9,
-      "overall_length_in": 3.8,
-      "finish": "Hardcoat Anodized"
+      "weight_oz": null,
+      "overall_length_in": null,
+      "finish": "Black"
     },
     "query": "EOTech holographic sight",
-    "verified_at": "2026-12-23T13:36:45.191570+00:00"
+    "verified_at": "2026-12-30T13:35:27.763387+00:00"
   },
   "tacfire:mar092s3": {
     "title": "TacFire MAR092S3 Charging Handle Black Aluminum Ambidextrous",
@@ -1523,10 +1523,10 @@
       "optic_footprint": null,
       "weight_oz": null,
       "overall_length_in": null,
-      "finish": "anodized black"
+      "finish": "Anodized black"
     },
     "query": "AR-15 ambidextrous charging handle",
-    "verified_at": "2026-12-29T13:33:22.931688+00:00"
+    "verified_at": "2026-12-30T13:32:59.440881+00:00"
   },
   "eotech xps2 68 2 moa tactical holographic red dot fde": {
     "title": "EOTECH XPS2 68/2 MOA Tactical Holographic Red Dot | FDE",
@@ -1637,5 +1637,27 @@
     },
     "query": "13 inch M-LOK handguard rail",
     "verified_at": "2026-12-29T13:39:28.852037+00:00"
+  },
+  "wraithworks:warp15blkc": {
+    "title": "Wraithworks WARP-15 Polymer Complete AR15 Lower Receiver",
+    "brand": "Wraithworks",
+    "mpn": "WARP15-BLK-C",
+    "price_usd": 167.59,
+    "url": "https://www.impactguns.com/rifle-receivers/wraithworks-warp-15-polymer-complete-ar15-lower-receiver-810046200025-warp15-blk-c",
+    "image_url": null,
+    "specs": {
+      "caliber": "Multi Cal",
+      "barrel_length_in": null,
+      "twist_rate": null,
+      "thread_pitch": null,
+      "handguard_system": null,
+      "handguard_length_in": null,
+      "optic_footprint": null,
+      "weight_oz": null,
+      "overall_length_in": null,
+      "finish": null
+    },
+    "query": "AR-15 complete lower receiver",
+    "verified_at": "2026-12-30T13:23:09.240390+00:00"
   }
 }
