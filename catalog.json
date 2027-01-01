@@ -524,7 +524,7 @@
     "url": "https://abcsportz.com/Presma-CH03-Ambidextrous-.223-/-5.56-/-9mm-Charging-Handle",
     "image_url": null,
     "specs": {
-      "caliber": ".223/5.56/9mm",
+      "caliber": ".223 / 5.56 / 9mm",
       "barrel_length_in": null,
       "twist_rate": null,
       "thread_pitch": null,
@@ -533,10 +533,10 @@
       "optic_footprint": null,
       "weight_oz": null,
       "overall_length_in": 7,
-      "finish": "anodized matte black"
+      "finish": "Anodized matte black"
     },
     "query": "AR-15 ambidextrous charging handle",
-    "verified_at": "2026-12-31T13:25:28.731072+00:00"
+    "verified_at": "2027-01-01T13:26:26.778924+00:00"
   },
   "durkin tactical:chh1500000004": {
     "title": "Ambidextrous Charging Handle .223/5.56/.300",
@@ -546,7 +546,7 @@
     "url": "https://www.durkintactical.com/product/ambidextrous-charging-handle-2/",
     "image_url": null,
     "specs": {
-      "caliber": ".223/5.56/.300",
+      "caliber": ".223 / 5.56 / .300",
       "barrel_length_in": null,
       "twist_rate": null,
       "thread_pitch": null,
@@ -555,10 +555,10 @@
       "optic_footprint": null,
       "weight_oz": 1.44,
       "overall_length_in": null,
-      "finish": "hard-coat anodized"
+      "finish": "Hard-coat anodized"
     },
     "query": "AR-15 ambidextrous charging handle",
-    "verified_at": "2026-12-31T13:25:29.713131+00:00"
+    "verified_at": "2027-01-01T13:26:27.319666+00:00"
   },
   "durkin tactical:chh1500000021": {
     "title": "AR-15 Ambidextrous Charging Handle - Black",
@@ -693,14 +693,14 @@
     "verified_at": "2026-12-24T13:33:55.774109+00:00"
   },
   "presma:ummard13": {
-    "title": "Presma 13\" M-LOK Handguard - Shark Forend - 223/5.56",
+    "title": "Presma 13\" M-LOK Handguard - Shark Forend for .223/5.56 Rifles",
     "brand": "Presma",
     "mpn": "UMMARD13",
     "price_usd": 55.95,
     "url": "https://abcsportz.com/presma-13-m-lok-handguard-shark-forend-223-5-56-ummard13/",
     "image_url": null,
     "specs": {
-      "caliber": ".223/5.56",
+      "caliber": null,
       "barrel_length_in": null,
       "twist_rate": null,
       "thread_pitch": null,
@@ -708,11 +708,11 @@
       "handguard_length_in": 13,
       "optic_footprint": null,
       "weight_oz": null,
-      "overall_length_in": 13,
+      "overall_length_in": null,
       "finish": null
     },
     "query": "13 inch M-LOK handguard rail",
-    "verified_at": "2026-12-26T13:21:40.539097+00:00"
+    "verified_at": "2027-01-01T13:31:24.395801+00:00"
   },
   "mcs:mmarb13": {
     "title": "AR-15 223/5.56 13\" Super Light Slim Free Float M-LOK Handguards with Partial Top Rail - Black",
@@ -722,7 +722,7 @@
     "url": "https://mcsgearup.com/ar-15-223-5-56-13-super-light-slim-free-float-m-lok-handguards-with-partial-top-rail-black/",
     "image_url": null,
     "specs": {
-      "caliber": "223/5.56",
+      "caliber": null,
       "barrel_length_in": null,
       "twist_rate": null,
       "thread_pitch": null,
@@ -730,11 +730,11 @@
       "handguard_length_in": 13,
       "optic_footprint": null,
       "weight_oz": 11,
-      "overall_length_in": 13,
+      "overall_length_in": null,
       "finish": "black anodized"
     },
     "query": "13 inch M-LOK handguard rail",
-    "verified_at": "2026-12-18T06:20:23.656374+00:00"
+    "verified_at": "2027-01-01T13:31:24.879918+00:00"
   },
   "bowden tactical:j1376013": {
     "title": "Bowden Tactical J1376013 13\" AR-15 Air-Rail Handguard, M-LOK, Black",
@@ -774,11 +774,11 @@
       "handguard_length_in": 13,
       "optic_footprint": null,
       "weight_oz": null,
-      "overall_length_in": 13,
+      "overall_length_in": null,
       "finish": "Hard-coat anodized black"
     },
     "query": "13 inch M-LOK handguard rail",
-    "verified_at": "2026-12-26T13:21:41.107686+00:00"
+    "verified_at": "2027-01-01T13:31:25.331797+00:00"
   },
   "next level armament:nlx550": {
     "title": "Next Level NLX550 13 In MLOK Handguard Black",
@@ -819,10 +819,10 @@
       "optic_footprint": null,
       "weight_oz": 32,
       "overall_length_in": null,
-      "finish": "Matte Black Hard-coat Anodized"
+      "finish": "Matte Black Hard-coat Anodized Mil 8625 Type 3 Class 2"
     },
     "query": "AR-15 complete lower receiver",
-    "verified_at": "2026-12-19T13:09:22.054807+00:00"
+    "verified_at": "2027-01-01T13:20:42.074718+00:00"
   },
   "saa:saamont406a2cns": {
     "title": "SAA AR15 Complete FORGED Lower Receiver w/ Tube, NO Stock - NO-LOGO",
@@ -841,10 +841,10 @@
       "optic_footprint": null,
       "weight_oz": 32,
       "overall_length_in": null,
-      "finish": "Matte Black Hard-coat Anodized"
+      "finish": "Matte Black Hard-coat Anodized Mil 8625 Type 3 Class 2"
     },
     "query": "AR-15 complete lower receiver",
-    "verified_at": "2026-12-19T13:09:22.482592+00:00"
+    "verified_at": "2027-01-01T13:20:42.481734+00:00"
   },
   "saa:saamont406cs": {
     "title": "SAA AR15 Complete FORGED Lower Receiver w/ M4 Collapsing Stock - NO-LOGO",
@@ -863,10 +863,10 @@
       "optic_footprint": null,
       "weight_oz": 32,
       "overall_length_in": null,
-      "finish": "Matte Black Hard-coat Anodized"
+      "finish": "Matte Black Hard-coat Anodized Mil 8625 Type 3 Class 2"
     },
     "query": "AR-15 complete lower receiver",
-    "verified_at": "2026-12-19T13:09:23.059470+00:00"
+    "verified_at": "2027-01-01T13:20:43.299724+00:00"
   },
   "tacfire 5 56x45mm 16 ar 15 complete upper receiver": {
     "title": "Tacfire 5.56x45mm 16\" AR-15 Complete Upper Receiver",
@@ -1397,7 +1397,7 @@
     "verified_at": "2026-12-29T13:39:27.871392+00:00"
   },
   "presma:marm13": {
-    "title": "Presma MARM13 AR-15 Super Light M-LOK Series Free Float Handguard 13\"",
+    "title": "Presma MARM13 - 13\" AR-15 Lightweight M-LOK Free Float Handguard for Ultimate Tactical Performance",
     "brand": "Presma",
     "mpn": "MARM13",
     "price_usd": 36.95,
@@ -1416,10 +1416,10 @@
       "finish": null
     },
     "query": "13 inch M-LOK handguard rail",
-    "verified_at": "2026-12-29T13:39:28.216095+00:00"
+    "verified_at": "2027-01-01T13:31:23.299312+00:00"
   },
   "presma:mmare13": {
-    "title": "Presma MMARE13 13\" M-LOK Free Float Handguard for .223/5.56 Uppers",
+    "title": "Presma MMARE13 13\" M-LOK Free Float Handguard for .223/5.56 - Lightweight Precision Tactical Upgrade",
     "brand": "Presma",
     "mpn": "MMARE13",
     "price_usd": 38.95,
@@ -1438,7 +1438,7 @@
       "finish": null
     },
     "query": "13 inch M-LOK handguard rail",
-    "verified_at": "2026-12-29T13:39:28.537186+00:00"
+    "verified_at": "2027-01-01T13:31:24.048709+00:00"
   },
   "one horse:ohcl01": {
     "title": "One Horse AR-15 Complete Lower Receiver Multi Caliber",
@@ -1523,10 +1523,10 @@
       "optic_footprint": null,
       "weight_oz": null,
       "overall_length_in": null,
-      "finish": "anodized black"
+      "finish": "Anodized black"
     },
     "query": "AR-15 ambidextrous charging handle",
-    "verified_at": "2026-12-31T13:25:29.389295+00:00"
+    "verified_at": "2027-01-01T13:26:27.253072+00:00"
   },
   "eotech xps2 68 2 moa tactical holographic red dot fde": {
     "title": "EOTECH XPS2 68/2 MOA Tactical Holographic Red Dot | FDE",
@@ -1659,5 +1659,71 @@
     },
     "query": "AR-15 complete lower receiver",
     "verified_at": "2026-12-30T13:23:09.240390+00:00"
+  },
+  "one horse:ohcl01850078799395": {
+    "title": "One Horse AR-15 Multi Cal Complete Lower Receiver",
+    "brand": "One Horse",
+    "mpn": "OH-CL01-850078799395",
+    "price_usd": 124.99,
+    "url": "https://www.sportsmanfulfillment.com/one-horse-ar-15-multi-cal-complete-lower-receiver/",
+    "image_url": null,
+    "specs": {
+      "caliber": "Multi",
+      "barrel_length_in": null,
+      "twist_rate": null,
+      "thread_pitch": null,
+      "handguard_system": null,
+      "handguard_length_in": null,
+      "optic_footprint": null,
+      "weight_oz": null,
+      "overall_length_in": null,
+      "finish": "Hardcoat anodized"
+    },
+    "query": "AR-15 complete lower receiver",
+    "verified_at": "2027-01-01T13:20:42.902552+00:00"
+  },
+  "andro corp industries:u55616mloknbcgch": {
+    "title": "Andro Corp Barreled AR-15 Upper Receiver - 5.56 - 16\"",
+    "brand": "Andro Corp Industries",
+    "mpn": "U55616MLOKNBCGCH",
+    "price_usd": 249.99,
+    "url": "https://www.primaryarms.com/andro-corp-556-ar15-barreled-upper-receiver-16in",
+    "image_url": null,
+    "specs": {
+      "caliber": "5.56 NATO",
+      "barrel_length_in": 16,
+      "twist_rate": "1:7",
+      "thread_pitch": "1/2x28",
+      "handguard_system": "M-LOK",
+      "handguard_length_in": 15,
+      "optic_footprint": null,
+      "weight_oz": null,
+      "overall_length_in": null,
+      "finish": "Melonite"
+    },
+    "query": "5.56 upper receiver assembly",
+    "verified_at": "2027-01-01T13:24:24.089591+00:00"
+  },
+  "eotech:xps20grn": {
+    "title": "EOTECH HWS XPS2 68 MOA Ring Green Reticle Holographic Weapon Sight",
+    "brand": "EOTECH",
+    "mpn": "XPS2-0GRN",
+    "price_usd": 639.63,
+    "url": "https://www.kygunco.com/product/eotech-xps2-0grn-xps2-green-holographic-weapon-sight",
+    "image_url": null,
+    "specs": {
+      "caliber": null,
+      "barrel_length_in": null,
+      "twist_rate": null,
+      "thread_pitch": null,
+      "handguard_system": null,
+      "handguard_length_in": null,
+      "optic_footprint": null,
+      "weight_oz": 9.0,
+      "overall_length_in": 3.8,
+      "finish": null
+    },
+    "query": "EOTech holographic sight",
+    "verified_at": "2027-01-01T13:29:14.909296+00:00"
   }
 }
